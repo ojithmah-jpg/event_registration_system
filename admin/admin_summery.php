@@ -21,7 +21,7 @@ require_once __DIR__ . '/admin_auth.php';
 
 <body>
 
-<?php include '../includes/admin_sidenavbar.php'; ?>
+
 
 <div class="main-content">
 
