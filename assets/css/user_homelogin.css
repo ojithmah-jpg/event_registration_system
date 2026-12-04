@@ -1,0 +1,503 @@
+
+
+/* ==============================
+   COLOR VARIABLES
+============================== */
+
+:root {
+    --navy: #172554;
+    --purple: #A855F7;
+    --light-lavender: #E9D5FF;
+    --pale-lavender: #F3E8FF;
+    --white: #FFFFFF;
+    --background: #F8F7FC;
+    --text-muted: #777777;
+}
+
+
+/* ==============================
+   GENERAL
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--background);
+    color: var(--navy);
+}
+
+
+/* ==============================
+   NAVIGATION BAR
+============================== */
+
+.navbar {
+    background: var(--navy);
+    padding: 15px 0;
+    box-shadow: 0 3px 12px rgba(23, 37, 84, 0.12);
+}
+
+.navbar-brand {
+    color: var(--white);
+    font-size: 23px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.navbar-brand:hover {
+    color: var(--light-lavender);
+}
+
+.navbar-nav .nav-link {
+    color: var(--light-lavender);
+    font-size: 14px;
+    margin-left: 15px;
+    transition: 0.3s;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    color: var(--white);
+}
+
+.navbar-toggler {
+    border-color: var(--light-lavender);
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+.profile-icon {
+    width: 38px;
+    height: 38px;
+    background: var(--purple);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 19px;
+}
+
+
+/* ==============================
+   DASHBOARD CONTAINER
+============================== */
+
+.dashboard-container {
+    padding-top: 35px;
+    padding-bottom: 45px;
+}
+
+
+/* ==============================
+   WELCOME SECTION
+============================== */
+
+.welcome-section {
+    background: linear-gradient(
+        120deg,
+        #172554,
+        #34266D,
+        #A855F7
+    );
+
+    padding: 38px;
+    border-radius: 18px;
+    color: white;
+    margin-bottom: 35px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(23, 37, 84, 0.12);
+}
+
+.welcome-section h1 {
+    font-size: 29px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.welcome-section p {
+    color: var(--light-lavender);
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.welcome-icon {
+    font-size: 90px;
+    color: rgba(255, 255, 255, 0.18);
+}
+
+.welcome-btn {
+    background: white;
+    color: var(--navy);
+    padding: 11px 22px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 12px;
+    transition: 0.3s;
+}
+
+.welcome-btn:hover {
+    background: var(--light-lavender);
+    color: var(--navy);
+    transform: translateY(-2px);
+}
+
+
+/* ==============================
+   SECTION HEADINGS
+============================== */
+
+.section-heading {
+    font-size: 21px;
+    font-weight: bold;
+    color: var(--navy);
+    margin-bottom: 8px;
+}
+
+.section-description {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-bottom: 22px;
+}
+
+
+/* ==============================
+   SUMMARY CARDS
+============================== */
+
+.summary-card {
+    background: white;
+    border: 1px solid #EEE5F8;
+    border-radius: 14px;
+    padding: 23px;
+    height: 100%;
+    transition: 0.3s;
+}
+
+.summary-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(23, 37, 84, 0.08);
+}
+
+.summary-icon {
+    width: 50px;
+    height: 50px;
+    background: var(--pale-lavender);
+    color: var(--purple);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 12px;
+    font-size: 23px;
+    margin-bottom: 16px;
+}
+
+.summary-card h3 {
+    font-size: 27px;
+    font-weight: bold;
+    color: var(--navy);
+    margin-bottom: 5px;
+}
+
+.summary-card p {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-bottom: 0;
+}
+
+
+/* ==============================
+   REGISTERED EVENTS
+============================== */
+
+.events-section {
+    margin-top: 45px;
+}
+
+.event-container {
+    background: white;
+    border: 1px solid #EEE5F8;
+    border-radius: 15px;
+    padding: 25px;
+    margin-bottom: 20px;
+}
+
+.event-placeholder {
+    background: #FAF7FE;
+    border: 1px dashed #C084FC;
+    border-radius: 12px;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.event-placeholder i {
+    font-size: 43px;
+    color: var(--purple);
+    margin-bottom: 15px;
+}
+
+.event-placeholder h5 {
+    color: var(--navy);
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.event-placeholder p {
+    color: var(--text-muted);
+    font-size: 13px;
+    margin-bottom: 0;
+}
+
+
+/* ==============================
+   EVENT DETAILS
+============================== */
+
+.event-details-box {
+    background: white;
+    border: 1px solid #EEE5F8;
+    border-radius: 15px;
+    padding: 22px;
+    margin-bottom: 20px;
+}
+
+.event-details-header {
+    background: var(--pale-lavender);
+    padding: 16px 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.event-details-header h5 {
+    font-size: 17px;
+    font-weight: bold;
+    color: var(--navy);
+    margin: 0;
+}
+
+.event-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+    color: var(--text-muted);
+    font-size: 13px;
+}
+
+.event-info i {
+    color: var(--purple);
+    font-size: 18px;
+}
+
+
+/* ==============================
+   BUTTONS
+============================== */
+
+.btn-purple {
+    background: var(--purple);
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-purple:hover:not(:disabled) {
+    background: #9333EA;
+    color: white;
+    transform: translateY(-2px);
+}
+
+.btn-purple:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+.btn-outline-purple {
+    background: white;
+    color: var(--purple);
+    border: 1px solid var(--purple);
+    padding: 9px 17px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.btn-outline-purple:hover {
+    background: var(--purple);
+    color: white;
+}
+
+
+/* ==============================
+   CERTIFICATE SECTION
+============================== */
+
+.certificate-section {
+    margin-top: 45px;
+}
+
+.purple-icon {
+    color: var(--purple);
+}
+
+.certificate-card {
+    background: white;
+    border: 1px solid #EEE5F8;
+    border-radius: 15px;
+    padding: 23px;
+    height: 100%;
+    transition: 0.3s;
+}
+
+.certificate-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(23, 37, 84, 0.08);
+}
+
+.certificate-icon {
+    width: 55px;
+    height: 55px;
+    background: var(--pale-lavender);
+    color: var(--purple);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    font-size: 27px;
+    margin-bottom: 17px;
+}
+
+.certificate-card h5 {
+    color: var(--navy);
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.certificate-card p {
+    font-size: 13px;
+    color: var(--text-muted);
+}
+
+.certificate-label {
+    color: #16A34A;
+    font-size: 12px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+
+/* ==============================
+   CERTIFICATE EMPTY AREA
+============================== */
+
+.certificate-placeholder {
+    background: #FAF7FE;
+    border: 1px dashed #C084FC;
+    border-radius: 12px;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.certificate-placeholder i {
+    font-size: 43px;
+    color: var(--purple);
+    margin-bottom: 15px;
+}
+
+.certificate-placeholder h5 {
+    color: var(--navy);
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.certificate-placeholder p {
+    color: var(--text-muted);
+    font-size: 13px;
+}
+
+
+/* ==============================
+   INFORMATION BOX
+============================== */
+
+.information-box {
+    background: var(--pale-lavender);
+    border: 1px solid var(--light-lavender);
+    border-radius: 10px;
+    padding: 17px;
+    margin-top: 25px;
+    font-size: 13px;
+    color: var(--navy);
+}
+
+.information-box i {
+    color: var(--purple);
+    font-size: 18px;
+    margin-right: 8px;
+}
+
+
+/* ==============================
+   FOOTER
+============================== */
+
+footer {
+    background: var(--navy);
+    color: var(--light-lavender);
+    text-align: center;
+    padding: 22px 15px;
+    margin-top: 35px;
+    font-size: 13px;
+}
+
+footer p {
+    margin-bottom: 5px;
+}
+
+
+/* ==============================
+   RESPONSIVE DESIGN
+============================== */
+
+@media (max-width: 768px) {
+
+    .welcome-section {
+        padding: 25px;
+    }
+
+    .welcome-section h1 {
+        font-size: 23px;
+    }
+
+    .welcome-icon {
+        display: none;
+    }
+
+    .section-heading {
+        font-size: 19px;
+    }
+
+    .event-container {
+        padding: 18px;
+    }
+
+}

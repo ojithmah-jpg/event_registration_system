@@ -1,0 +1,135 @@
+
+/* =========================
+   FOOTER SECTION
+========================= */
+
+.footer {
+    background-color: #0b2d50;
+    color: #ffffff;
+    margin-top: 40px;
+}
+
+/* Main footer layout */
+.footer-container {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1.3fr;
+    gap: 40px;
+
+    padding: 50px 5%;
+}
+
+/* Footer logo */
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+
+    margin-bottom: 20px;
+}
+
+.footer-logo-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 40px;
+    height: 40px;
+
+    background-color: #2563eb;
+    border-radius: 8px;
+
+    font-size: 22px;
+}
+
+/* Footer description */
+.footer-about p {
+    color: #cbd5e1;
+    font-size: 14px;
+    line-height: 1.8;
+    max-width: 320px;
+}
+
+/* Footer headings */
+.footer-links h3,
+.footer-contact h3 {
+    font-size: 16px;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+/* Remove default list styling */
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* Footer links */
+.footer-links li {
+    margin-bottom: 13px;
+}
+
+.footer-links a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-size: 14px;
+
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #60a5fa;
+}
+
+/* Contact details */
+.footer-contact p {
+    color: #cbd5e1;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+/* Bottom copyright area */
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+
+    padding: 20px 5%;
+    border-top: 1px solid #294866;
+}
+
+.footer-bottom p {
+    color: #cbd5e1;
+    font-size: 12px;
+    margin: 0;
+}
+
+/* Tablet screens */
+@media (max-width: 900px) {
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+}
+
+/* Mobile screens */
+@media (max-width: 600px) {
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 35px 20px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+}

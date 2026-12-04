@@ -1,0 +1,292 @@
+
+/* =====================================
+   MAIN PAGE LAYOUT
+===================================== */
+
+body {
+    margin: 0;
+    background: #FAF9FF;
+    font-family: 'Inter', sans-serif;
+}
+
+.main-content {
+    margin-left: 260px;
+    width: calc(100% - 260px);
+    min-height: 100vh;
+    padding: 35px 40px;
+    transition: all 0.3s ease;
+}
+
+.event-page {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* =====================================
+   PAGE HEADER
+===================================== */
+
+.event-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.event-header h1 {
+    color: #172554;
+    font-size: 30px;
+    font-weight: 800;
+    margin: 8px 0;
+}
+
+.event-header p {
+    color: #64748B;
+    margin: 0;
+}
+
+.page-label {
+    color: #6246EA;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+/* =====================================
+   BACK BUTTON
+===================================== */
+
+.btn-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 11px 20px;
+    background: white;
+    color: #6246EA;
+    border: 1px solid #6246EA;
+    border-radius: 9px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-back:hover {
+    background: #6246EA;
+    color: white;
+}
+
+/* =====================================
+   FORM CARD
+===================================== */
+
+.event-form-card {
+    background: white;
+    padding: 35px;
+    border-radius: 16px;
+    box-shadow: 0 5px 25px rgba(23, 37, 84, 0.06);
+}
+
+/* =====================================
+   FORM HEADING
+===================================== */
+
+.form-heading {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid #EAEAF2;
+    margin-bottom: 30px;
+}
+
+.form-icon {
+    width: 50px;
+    height: 50px;
+    background: #F3E8FF;
+    color: #6246EA;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+}
+
+.form-heading h2 {
+    color: #172554;
+    font-size: 21px;
+    font-weight: 750;
+    margin-bottom: 5px;
+}
+
+.form-heading p {
+    color: #64748B;
+    font-size: 14px;
+    margin: 0;
+}
+
+/* =====================================
+   FORM SECTIONS
+===================================== */
+
+.form-section {
+    margin-bottom: 35px;
+}
+
+.form-section h3 {
+    color: #172554;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.form-section h3 i {
+    color: #6246EA;
+    margin-right: 8px;
+}
+
+/* =====================================
+   INPUT FIELDS
+===================================== */
+
+.form-label {
+    color: #172554;
+    font-weight: 650;
+    font-size: 14px;
+    margin-bottom: 9px;
+}
+
+.form-control,
+.form-select {
+    min-height: 46px;
+    border: 1px solid #DCDCE8;
+    border-radius: 9px;
+    padding: 11px 14px;
+    font-size: 14px;
+}
+
+textarea.form-control {
+    min-height: 120px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #6246EA;
+    box-shadow: 0 0 0 3px rgba(98, 70, 234, 0.12);
+}
+
+.form-text {
+    color: #64748B;
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+/* =====================================
+   IMAGE PREVIEW
+===================================== */
+
+#imagePreview {
+    width: 100%;
+    max-width: 350px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 1px solid #E5E7EB;
+}
+
+/* =====================================
+   FORM ACTION BUTTONS
+===================================== */
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    padding-top: 25px;
+    border-top: 1px solid #EAEAF2;
+}
+
+.btn-clear,
+.btn-publish {
+    min-width: 145px;
+    min-height: 45px;
+    padding: 10px 20px;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-clear {
+    background: white;
+    color: #64748B;
+    border: 1px solid #CBD5E1;
+}
+
+.btn-clear:hover {
+    background: #F1F5F9;
+    color: #172554;
+}
+
+.btn-publish {
+    background: linear-gradient(135deg, #6246EA, #8065F2);
+    color: white;
+    border: none;
+    box-shadow: 0 4px 10px rgba(98, 70, 234, 0.2);
+}
+
+.btn-publish:hover {
+    background: linear-gradient(135deg, #5035D5, #6246EA);
+    transform: translateY(-2px);
+    box-shadow: 0 7px 16px rgba(98, 70, 234, 0.3);
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 992px) {
+
+    .main-content {
+        padding: 25px;
+    }
+
+    .event-form-card {
+        padding: 25px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .main-content {
+        margin-left: 0;
+        width: 100%;
+        padding: 20px 15px;
+    }
+
+    .event-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .event-header h1 {
+        font-size: 25px;
+    }
+
+    .event-form-card {
+        padding: 20px;
+    }
+
+    .form-actions {
+        flex-direction: column-reverse;
+    }
+
+    .btn-clear,
+    .btn-publish {
+        width: 100%;
+    }
+
+}
