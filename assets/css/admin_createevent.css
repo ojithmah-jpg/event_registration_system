@@ -1,11 +1,27 @@
 
 /* =====================================
+   EVENTIQ EVENT FORM
+   Navy Blue | White
+===================================== */
+
+:root {
+    --navy: #172554;
+    --navy-dark: #101B40;
+    --navy-light: #E8EDF7;
+    --white: #FFFFFF;
+    --background: #F4F6FB;
+    --border: #DCE2ED;
+    --text: #25324B;
+    --muted: #64748B;
+}
+
+/* =====================================
    MAIN PAGE LAYOUT
 ===================================== */
 
 body {
     margin: 0;
-    background: #FAF9FF;
+    background: var(--background);
     font-family: 'Inter', sans-serif;
 }
 
@@ -36,20 +52,23 @@ body {
 }
 
 .event-header h1 {
-    color: #172554;
-    font-size: 30px;
+    color: var(--navy);
+    font-size: 32px;
     font-weight: 800;
     margin: 8px 0;
 }
 
 .event-header p {
-    color: #64748B;
+    color: var(--navy);
+    font-size: 15px;
+    font-weight: 100;
     margin: 0;
+   font-weight: 600;
 }
 
 .page-label {
-    color: #6246EA;
-    font-size: 12px;
+    color: var(--navy);
+    font-size: 13px;
     font-weight: 800;
     letter-spacing: 1.5px;
 }
@@ -63,18 +82,19 @@ body {
     align-items: center;
     gap: 8px;
     padding: 11px 20px;
-    background: white;
-    color: #6246EA;
-    border: 1px solid #6246EA;
+    background: var(--white);
+    color: var(--navy);
+    border: 1px solid var(--navy);
     border-radius: 9px;
     text-decoration: none;
+    font-size: 17px;
     font-weight: 600;
     transition: 0.3s;
 }
 
 .btn-back:hover {
-    background: #6246EA;
-    color: white;
+    background: var(--navy);
+    color: var(--white);
 }
 
 /* =====================================
@@ -82,10 +102,10 @@ body {
 ===================================== */
 
 .event-form-card {
-    background: white;
+    background: var(--white);
     padding: 35px;
     border-radius: 16px;
-    box-shadow: 0 5px 25px rgba(23, 37, 84, 0.06);
+    box-shadow: 0 5px 25px rgba(23, 37, 84, 0.07);
 }
 
 /* =====================================
@@ -97,32 +117,33 @@ body {
     align-items: center;
     gap: 16px;
     padding-bottom: 25px;
-    border-bottom: 1px solid #EAEAF2;
+    border-bottom: 1px solid var(--border);
     margin-bottom: 30px;
 }
 
 .form-icon {
     width: 50px;
     height: 50px;
-    background: #F3E8FF;
-    color: #6246EA;
+    background: var(--navy-light);
+    color: var(--white);
     border-radius: 12px;
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 25px;
+    font-size: 26px;
 }
 
 .form-heading h2 {
-    color: #172554;
-    font-size: 21px;
+    color: var(--navy);
+    font-size: 22px;
     font-weight: 750;
     margin-bottom: 5px;
 }
 
 .form-heading p {
-    color: #64748B;
+    color: var(--muted);
     font-size: 14px;
+    font-weight: 400;
     margin: 0;
 }
 
@@ -135,14 +156,14 @@ body {
 }
 
 .form-section h3 {
-    color: #172554;
-    font-size: 18px;
+    color: var(--navy);
+    font-size: 19px;
     font-weight: 700;
     margin-bottom: 25px;
 }
 
 .form-section h3 i {
-    color: #6246EA;
+    color: var(--navy);
     margin-right: 8px;
 }
 
@@ -151,7 +172,7 @@ body {
 ===================================== */
 
 .form-label {
-    color: #172554;
+    color: var(--navy);
     font-weight: 650;
     font-size: 14px;
     margin-bottom: 9px;
@@ -160,10 +181,13 @@ body {
 .form-control,
 .form-select {
     min-height: 46px;
-    border: 1px solid #DCDCE8;
+    border: 1px solid var(--border);
     border-radius: 9px;
     padding: 11px 14px;
     font-size: 14px;
+    font-weight: 400;
+    color: var(--text);
+    background-color: var(--white);
 }
 
 textarea.form-control {
@@ -172,13 +196,14 @@ textarea.form-control {
 
 .form-control:focus,
 .form-select:focus {
-    border-color: #6246EA;
-    box-shadow: 0 0 0 3px rgba(98, 70, 234, 0.12);
+    border-color: var(--navy);
+    box-shadow: 0 0 0 3px rgba(23, 37, 84, 0.12);
 }
 
 .form-text {
-    color: #64748B;
-    font-size: 12px;
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: 400;
     margin-top: 8px;
 }
 
@@ -192,7 +217,7 @@ textarea.form-control {
     height: 200px;
     object-fit: cover;
     border-radius: 12px;
-    border: 1px solid #E5E7EB;
+    border: 1px solid var(--border);
 }
 
 /* =====================================
@@ -204,7 +229,7 @@ textarea.form-control {
     justify-content: flex-end;
     gap: 15px;
     padding-top: 25px;
-    border-top: 1px solid #EAEAF2;
+    border-top: 1px solid var(--border);
 }
 
 .btn-clear,
@@ -220,27 +245,29 @@ textarea.form-control {
 }
 
 .btn-clear {
-    background: white;
-    color: #64748B;
-    border: 1px solid #CBD5E1;
+    background: var(--white);
+    color: var(--navy);
+    border: 1px solid var(--navy);
 }
 
 .btn-clear:hover {
-    background: #F1F5F9;
-    color: #172554;
+    background: var(--navy-light);
+    color: var(--navy-dark);
 }
 
 .btn-publish {
-    background: linear-gradient(135deg, #6246EA, #8065F2);
-    color: white;
-    border: none;
-    box-shadow: 0 4px 10px rgba(98, 70, 234, 0.2);
+    background: var(--navy);
+    color: var(--white);
+    border: 1px solid var(--navy);
+    box-shadow: 0 4px 10px rgba(23, 37, 84, 0.18);
 }
 
 .btn-publish:hover {
-    background: linear-gradient(135deg, #5035D5, #6246EA);
+    background: var(--navy-dark);
+    border-color: var(--navy-dark);
+    color: var(--white);
     transform: translateY(-2px);
-    box-shadow: 0 7px 16px rgba(98, 70, 234, 0.3);
+    box-shadow: 0 7px 16px rgba(23, 37, 84, 0.25);
 }
 
 /* =====================================
@@ -273,11 +300,24 @@ textarea.form-control {
     }
 
     .event-header h1 {
-        font-size: 25px;
+        font-size: 27px;
+        font-weight: 800;
+    }
+
+    .event-header p {
+        font-size: 16px;
     }
 
     .event-form-card {
         padding: 20px;
+    }
+
+    .form-heading h2 {
+        font-size: 20px;
+    }
+
+    .form-section h3 {
+        font-size: 18px;
     }
 
     .form-actions {

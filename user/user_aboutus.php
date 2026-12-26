@@ -1,17 +1,17 @@
-
 <?php include '../includes/header.php'; ?>
 
-<link rel="stylesheet" href="/event-registration-system/assets/css/user_aboutus.css">
+<head>
+    <title>About Us | User | EVENTIQ</title>
+    <link rel="stylesheet" href="/event-registration-system/assets/css/user_aboutus.css">
+</head>
 
 <!-- =========================================
      ABOUT HERO SECTION
 ========================================= -->
 
 <section class="about-hero">
-
     <div class="container">
         <div class="about-hero-content">
-
             <span class="about-badge">
                 <i class="bi bi-stars"></i>
                 GET TO KNOW EVENTIQ
@@ -28,31 +28,23 @@
             </p>
 
             <div class="about-breadcrumb">
-                <a href="homepage.php">Home</a>
+                <a href="user_home.php">Home</a>
                 <i class="bi bi-chevron-right"></i>
                 <span>About Us</span>
             </div>
-
         </div>
     </div>
-
 </section>
-
 
 <!-- =========================================
      ABOUT INTRODUCTION
 ========================================= -->
 
 <section class="about-intro">
-
     <div class="container">
-
         <div class="row align-items-center g-5">
-
             <div class="col-lg-6">
-
                 <div class="about-image-wrapper">
-
                     <img
                         src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=1000"
                         alt="Professional event management"
@@ -67,16 +59,11 @@
                             <p>Better experiences</p>
                         </div>
                     </div>
-
                 </div>
-
             </div>
 
-
             <div class="col-lg-6">
-
                 <div class="about-text-content">
-
                     <span class="section-label">
                         <span></span> WHO WE ARE
                     </span>
@@ -106,32 +93,23 @@
                         certificates to eligible participants.
                     </p>
 
-                    <a href="events.php" class="about-button">
+                    <a href="user_viewevents.php" class="about-button">
                         Explore Our Events
                         <i class="bi bi-arrow-up-right"></i>
                     </a>
-
                 </div>
-
             </div>
-
         </div>
-
     </div>
-
 </section>
-
 
 <!-- =========================================
      MISSION AND VISION
 ========================================= -->
 
 <section class="mission-section">
-
     <div class="container">
-
         <div class="section-heading">
-
             <span class="section-label">
                 <span></span> OUR PURPOSE
             </span>
@@ -144,16 +122,11 @@
                 Our focus is to make event management more organized,
                 accessible and efficient.
             </p>
-
         </div>
 
-
         <div class="row g-4">
-
             <div class="col-md-6">
-
                 <div class="purpose-card">
-
                     <div class="purpose-icon">
                         <i class="bi bi-bullseye"></i>
                     </div>
@@ -169,16 +142,11 @@
                     </p>
 
                     <span class="purpose-number">01</span>
-
                 </div>
-
             </div>
 
-
             <div class="col-md-6">
-
                 <div class="purpose-card vision-card">
-
                     <div class="purpose-icon">
                         <i class="bi bi-eye"></i>
                     </div>
@@ -194,28 +162,19 @@
                     </p>
 
                     <span class="purpose-number">02</span>
-
                 </div>
-
             </div>
-
         </div>
-
     </div>
-
 </section>
-
 
 <!-- =========================================
      WHAT WE OFFER
 ========================================= -->
 
 <section class="about-features">
-
     <div class="container">
-
         <div class="section-heading">
-
             <span class="section-label">
                 <span></span> WHAT WE OFFER
             </span>
@@ -229,18 +188,12 @@
                 Essential tools designed to make every stage
                 of event management easier.
             </p>
-
         </div>
 
-
         <div class="row g-4">
-
-            <!-- ONLINE REGISTRATION -->
-
+            <!-- EVENT MANAGEMENT -->
             <div class="col-lg-4 col-md-6">
-
                 <div class="about-feature-card">
-
                     <div class="about-feature-icon">
                         <i class="bi bi-calendar2-check"></i>
                     </div>
@@ -252,18 +205,12 @@
                         event information, including dates,
                         venues and registration limits.
                     </p>
-
                 </div>
-
             </div>
 
-
-            <!-- PARTICIPANT REGISTRATION -->
-
+            <!-- ONLINE REGISTRATION -->
             <div class="col-lg-4 col-md-6">
-
                 <div class="about-feature-card">
-
                     <div class="about-feature-icon">
                         <i class="bi bi-person-check"></i>
                     </div>
@@ -275,18 +222,12 @@
                         and register conveniently through
                         the online platform.
                     </p>
-
                 </div>
-
             </div>
 
-
             <!-- QR ATTENDANCE -->
-
             <div class="col-lg-4 col-md-6">
-
                 <div class="about-feature-card">
-
                     <div class="about-feature-icon">
                         <i class="bi bi-qr-code-scan"></i>
                     </div>
@@ -298,18 +239,12 @@
                         record participant attendance efficiently
                         and accurately.
                     </p>
-
                 </div>
-
             </div>
 
-
-            <!-- CERTIFICATES -->
-
+            <!-- DIGITAL CERTIFICATES -->
             <div class="col-lg-4 col-md-6">
-
                 <div class="about-feature-card">
-
                     <div class="about-feature-icon">
                         <i class="bi bi-award"></i>
                     </div>
@@ -321,18 +256,12 @@
                         download certificates for successfully
                         attended events.
                     </p>
-
                 </div>
-
             </div>
 
-
-            <!-- REPORTS -->
-
+            <!-- EVENT REPORTS -->
             <div class="col-lg-4 col-md-6">
-
                 <div class="about-feature-card">
-
                     <div class="about-feature-icon">
                         <i class="bi bi-bar-chart-line"></i>
                     </div>
@@ -344,18 +273,12 @@
                         attendance records and attendance
                         percentages through summary reports.
                     </p>
-
                 </div>
-
             </div>
 
-
-            <!-- DIGITAL PLATFORM -->
-
+            <!-- CENTRALIZED PLATFORM -->
             <div class="col-lg-4 col-md-6">
-
                 <div class="about-feature-card">
-
                     <div class="about-feature-icon">
                         <i class="bi bi-laptop"></i>
                     </div>
@@ -367,30 +290,20 @@
                         management activities are organized
                         within one convenient digital system.
                     </p>
-
                 </div>
-
             </div>
-
         </div>
-
     </div>
-
 </section>
-
 
 <!-- =========================================
      WHY EVENTIQ
 ========================================= -->
 
 <section class="why-section">
-
     <div class="container">
-
         <div class="row align-items-center g-4">
-
             <div class="col-lg-5">
-
                 <span class="section-label">
                     <span></span> WHY EVENTIQ
                 </span>
@@ -406,18 +319,15 @@
                     brings important activities together to
                     improve organization and efficiency.
                 </p>
-
             </div>
 
-
             <div class="col-lg-7">
-
                 <div class="why-list">
-
                     <div class="why-item">
                         <div class="why-check">
                             <i class="bi bi-check-lg"></i>
                         </div>
+
                         <div>
                             <h4>Reduced Manual Work</h4>
                             <p>Simplifies registration and attendance activities.</p>
@@ -428,6 +338,7 @@
                         <div class="why-check">
                             <i class="bi bi-check-lg"></i>
                         </div>
+
                         <div>
                             <h4>Improved Record Accuracy</h4>
                             <p>Helps maintain organized participant information.</p>
@@ -438,6 +349,7 @@
                         <div class="why-check">
                             <i class="bi bi-check-lg"></i>
                         </div>
+
                         <div>
                             <h4>Efficient Attendance Tracking</h4>
                             <p>Supports QR code-based attendance verification.</p>
@@ -448,33 +360,25 @@
                         <div class="why-check">
                             <i class="bi bi-check-lg"></i>
                         </div>
+
                         <div>
                             <h4>Convenient Digital Access</h4>
                             <p>Provides participants with easy access to event information.</p>
                         </div>
                     </div>
-
                 </div>
-
             </div>
-
         </div>
-
     </div>
-
 </section>
 
-
 <!-- =========================================
-     ABOUT CTA
+     ABOUT CALL TO ACTION
 ========================================= -->
 
 <section class="about-cta">
-
     <div class="container">
-
         <div class="about-cta-content">
-
             <div class="cta-icon">
                 <i class="bi bi-stars"></i>
             </div>
@@ -491,16 +395,12 @@
                 a simpler way to register and participate.
             </p>
 
-            <a href="events.php" class="about-cta-button">
+            <a href="user_viewevents.php" class="about-cta-button">
                 Explore Events
                 <i class="bi bi-arrow-up-right"></i>
             </a>
-
         </div>
-
     </div>
-
 </section>
-
 
 <?php include '../includes/footer.php'; ?>

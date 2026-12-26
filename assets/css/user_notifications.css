@@ -1,0 +1,189 @@
+
+/* =====================================
+   EVENTIQ - USER NOTIFICATIONS
+   NAVY BLUE | PURPLE | WHITE
+===================================== */
+
+.notification-section {
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 14px;
+    padding: 24px;
+    margin-bottom: 30px;
+}
+
+.notification-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.notification-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.notification-title > i {
+    color: #6246EA;
+    font-size: 23px;
+}
+
+.notification-title h2 {
+    color: #172554;
+    font-size: 20px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.notification-count {
+    background: #6246EA;
+    color: #FFFFFF;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 4px 9px;
+    border-radius: 20px;
+}
+
+.mark-read-button {
+    background: transparent;
+    border: none;
+    color: #6246EA;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.mark-read-button:hover {
+    color: #4F35D5;
+    text-decoration: underline;
+}
+
+.notification-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.notification-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 17px;
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+}
+
+.notification-card.unread {
+    background: #F5F3FF;
+    border-left: 4px solid #6246EA;
+}
+
+.notification-icon {
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #EDE9FE;
+    color: #6246EA;
+    border-radius: 10px;
+    font-size: 20px;
+}
+
+.notification-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.notification-message-heading {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 7px;
+}
+
+.notification-message-heading h3 {
+    color: #172554;
+    font-size: 15px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.new-label {
+    background: #6246EA;
+    color: #FFFFFF;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 3px 7px;
+    border-radius: 20px;
+}
+
+.notification-content p {
+    color: #64748B;
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.notification-date {
+    display: block;
+    color: #94A3B8;
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+.notification-date i {
+    margin-right: 5px;
+}
+
+.notification-link {
+    color: #6246EA;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.notification-link:hover {
+    color: #4F35D5;
+    text-decoration: underline;
+}
+
+.notification-empty {
+    text-align: center;
+    padding: 35px 15px;
+    color: #94A3B8;
+}
+
+.notification-empty i {
+    font-size: 32px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.notification-empty p {
+    margin: 0;
+    font-size: 14px;
+}
+
+@media (max-width: 576px) {
+
+    .notification-section {
+        padding: 16px;
+    }
+
+    .notification-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .notification-card {
+        padding: 13px;
+    }
+
+}

@@ -1,17 +1,25 @@
 
-
 /* ==============================
    COLOR VARIABLES
 ============================== */
 
 :root {
-    --navy: #172554;
-    --purple: #A855F7;
-    --light-lavender: #E9D5FF;
-    --pale-lavender: #F3E8FF;
+    --navy: #263B70;
+    --navy-light: #40558A;
+    --navy-medium: #5269A0;
+    --navy-dark: #1E315F;
+
     --white: #FFFFFF;
-    --background: #F8F7FC;
-    --text-muted: #777777;
+
+    --purple: #7048E8;
+    --light-purple: #F0EBFF;
+
+    --background: #F5F7FC;
+    --light-blue: #EAF0FA;
+
+    --border: #E2E8F0;
+    --text: #263B70;
+    --text-muted: #64748B;
 }
 
 
@@ -39,7 +47,8 @@ body {
 .navbar {
     background: var(--navy);
     padding: 15px 0;
-    box-shadow: 0 3px 12px rgba(23, 37, 84, 0.12);
+    border-bottom: 1px solid rgba(255,255,255,0.15);
+    box-shadow: 0 3px 12px rgba(0,0,0,0.12);
 }
 
 .navbar-brand {
@@ -50,11 +59,11 @@ body {
 }
 
 .navbar-brand:hover {
-    color: var(--light-lavender);
+    color: var(--white);
 }
 
 .navbar-nav .nav-link {
-    color: var(--light-lavender);
+    color: var(--white);
     font-size: 14px;
     margin-left: 15px;
     transition: 0.3s;
@@ -62,22 +71,28 @@ body {
 
 .navbar-nav .nav-link:hover,
 .navbar-nav .nav-link.active {
-    color: var(--white);
+    color: #D8C8FF;
+    font-weight: bold;
 }
 
 .navbar-toggler {
-    border-color: var(--light-lavender);
+    border-color: var(--white);
 }
 
 .navbar-toggler:focus {
     box-shadow: none;
 }
 
+.navbar-toggler-icon {
+    filter: brightness(0) invert(1);
+}
+
 .profile-icon {
     width: 38px;
     height: 38px;
-    background: var(--purple);
-    color: white;
+    background: var(--navy-light);
+    color: var(--white);
+    border: 1px solid rgba(255,255,255,0.3);
     border-radius: 50%;
     display: flex;
     justify-content: center;
@@ -85,6 +100,188 @@ body {
     font-size: 19px;
 }
 
+
+
+/* =====================================
+   CERTIFICATE SECTION
+===================================== */
+
+.certificate-count {
+    background: #F3E8FF;
+    color: #6246EA;
+    padding: 10px 18px;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+
+/* CERTIFICATE CARD */
+
+.certificate-card {
+    background: #FFFFFF;
+    border: 1px solid #E8E4F3;
+    border-radius: 16px;
+    padding: 24px;
+    height: 100%;
+    transition: 0.3s ease;
+}
+
+.certificate-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(23, 37, 84, 0.10);
+    border-color: #6246EA;
+}
+
+
+/* CARD HEADER */
+
+.certificate-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+
+/* CERTIFICATE ICON */
+
+.certificate-icon {
+    width: 52px;
+    height: 52px;
+    background: #F3E8FF;
+    color: #6246EA;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 13px;
+    font-size: 25px;
+}
+
+
+/* CERTIFICATE STATUS */
+
+.certificate-status {
+    color: #198754;
+    background: #E8F7EF;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+
+/* EVENT NAME */
+
+.certificate-card h5 {
+    color: #172554;
+    font-weight: 700;
+    margin-bottom: 7px;
+}
+
+.certificate-card p {
+    color: #777777;
+    font-size: 14px;
+}
+
+
+/* CERTIFICATE DETAILS */
+
+.certificate-details {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.certificate-details div {
+    font-size: 13px;
+    color: #555555;
+    overflow-wrap: anywhere;
+}
+
+.certificate-details i {
+    color: #6246EA;
+    margin-right: 7px;
+}
+
+.certificate-details span {
+    font-weight: 600;
+    color: #172554;
+}
+
+
+/* VIEW CERTIFICATE BUTTON */
+
+.certificate-actions {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.certificate-actions .btn-purple {
+    background: #6246EA;
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 11px 18px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 13px;
+    transition: 0.3s ease;
+}
+
+.certificate-actions .btn-purple:hover {
+    background: #4F35D5;
+    color: #FFFFFF;
+}
+
+
+/* EMPTY CERTIFICATE AREA */
+
+.certificate-placeholder {
+    background: #FFFFFF;
+    border: 1px dashed #C8B7EF;
+    border-radius: 15px;
+    padding: 45px 20px;
+    text-align: center;
+}
+
+.certificate-placeholder > i {
+    font-size: 48px;
+    color: #6246EA;
+    margin-bottom: 15px;
+}
+
+.certificate-placeholder h5 {
+    color: #172554;
+    font-weight: 700;
+}
+
+.certificate-placeholder p {
+    color: #777777;
+    max-width: 500px;
+    margin: 10px auto 0;
+    line-height: 1.7;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 576px) {
+
+    .certificate-card {
+        padding: 18px;
+    }
+
+    .certificate-actions {
+        width: 100%;
+    }
+
+    .certificate-actions .btn-purple {
+        width: 100%;
+        text-align: center;
+    }
+
+}
 
 /* ==============================
    DASHBOARD CONTAINER
@@ -103,39 +300,42 @@ body {
 .welcome-section {
     background: linear-gradient(
         120deg,
-        #172554,
-        #34266D,
-        #A855F7
+        #263B70,
+        #40558A,
+        #5269A0
     );
 
     padding: 38px;
+    border: 1px solid rgba(255,255,255,0.2);
     border-radius: 18px;
-    color: white;
-    margin-bottom: 35px;
+    color: var(--white);
+    margin: 35px auto;
     position: relative;
     overflow: hidden;
-    box-shadow: 0 8px 25px rgba(23, 37, 84, 0.12);
+
+    box-shadow: 0 8px 25px rgba(38,59,112,0.18);
 }
 
 .welcome-section h1 {
     font-size: 29px;
     font-weight: bold;
     margin-bottom: 12px;
+    color: var(--white);
 }
 
 .welcome-section p {
-    color: var(--light-lavender);
+    color: var(--white);
     font-size: 15px;
     line-height: 1.7;
 }
 
 .welcome-icon {
     font-size: 90px;
-    color: rgba(255, 255, 255, 0.18);
+    color: var(--white);
 }
 
 .welcome-btn {
-    background: white;
+    background: var(--white);
     color: var(--navy);
     padding: 11px 22px;
     border-radius: 8px;
@@ -148,7 +348,7 @@ body {
 }
 
 .welcome-btn:hover {
-    background: var(--light-lavender);
+    background: #E8ECF5;
     color: var(--navy);
     transform: translateY(-2px);
 }
@@ -163,6 +363,9 @@ body {
     font-weight: bold;
     color: var(--navy);
     margin-bottom: 8px;
+
+    border-left: 4px solid var(--purple);
+    padding-left: 12px;
 }
 
 .section-description {
@@ -177,27 +380,34 @@ body {
 ============================== */
 
 .summary-card {
-    background: white;
-    border: 1px solid #EEE5F8;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-top: 4px solid var(--navy-light);
     border-radius: 14px;
     padding: 23px;
     height: 100%;
     transition: 0.3s;
+
+    box-shadow: 0 4px 15px rgba(38,59,112,0.06);
 }
 
 .summary-card:hover {
     transform: translateY(-5px);
-    box-shadow: 0 8px 25px rgba(23, 37, 84, 0.08);
+    border-top-color: var(--purple);
+
+    box-shadow: 0 8px 25px rgba(38,59,112,0.12);
 }
 
 .summary-icon {
     width: 50px;
     height: 50px;
-    background: var(--pale-lavender);
-    color: var(--purple);
+    background: var(--light-blue);
+    color: var(--navy);
+
     display: flex;
     justify-content: center;
     align-items: center;
+
     border-radius: 12px;
     font-size: 23px;
     margin-bottom: 16px;
@@ -226,16 +436,19 @@ body {
 }
 
 .event-container {
-    background: white;
-    border: 1px solid #EEE5F8;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--navy-light);
     border-radius: 15px;
     padding: 25px;
     margin-bottom: 20px;
+
+    box-shadow: 0 4px 15px rgba(38,59,112,0.05);
 }
 
 .event-placeholder {
-    background: #FAF7FE;
-    border: 1px dashed #C084FC;
+    background: var(--light-blue);
+    border: 1px dashed #A5B4CC;
     border-radius: 12px;
     padding: 40px 20px;
     text-align: center;
@@ -243,7 +456,7 @@ body {
 
 .event-placeholder i {
     font-size: 43px;
-    color: var(--purple);
+    color: var(--navy);
     margin-bottom: 15px;
 }
 
@@ -265,15 +478,16 @@ body {
 ============================== */
 
 .event-details-box {
-    background: white;
-    border: 1px solid #EEE5F8;
+    background: var(--white);
+    border: 1px solid var(--border);
     border-radius: 15px;
     padding: 22px;
     margin-bottom: 20px;
 }
 
 .event-details-header {
-    background: var(--pale-lavender);
+    background: var(--navy);
+    border: 1px solid var(--navy);
     padding: 16px 20px;
     border-radius: 10px;
     margin-bottom: 20px;
@@ -282,7 +496,7 @@ body {
 .event-details-header h5 {
     font-size: 17px;
     font-weight: bold;
-    color: var(--navy);
+    color: var(--white);
     margin: 0;
 }
 
@@ -291,7 +505,7 @@ body {
     align-items: center;
     gap: 12px;
     margin-bottom: 16px;
-    color: var(--text-muted);
+    color: var(--text);
     font-size: 13px;
 }
 
@@ -306,9 +520,9 @@ body {
 ============================== */
 
 .btn-purple {
-    background: var(--purple);
-    color: white;
-    border: none;
+    background: var(--navy);
+    color: var(--white);
+    border: 1px solid var(--navy);
     padding: 10px 18px;
     border-radius: 7px;
     font-size: 13px;
@@ -317,8 +531,9 @@ body {
 }
 
 .btn-purple:hover:not(:disabled) {
-    background: #9333EA;
-    color: white;
+    background: var(--purple);
+    color: var(--white);
+    border-color: var(--purple);
     transform: translateY(-2px);
 }
 
@@ -328,9 +543,9 @@ body {
 }
 
 .btn-outline-purple {
-    background: white;
-    color: var(--purple);
-    border: 1px solid var(--purple);
+    background: transparent;
+    color: var(--navy);
+    border: 1px solid var(--navy);
     padding: 9px 17px;
     border-radius: 7px;
     font-size: 13px;
@@ -341,8 +556,8 @@ body {
 }
 
 .btn-outline-purple:hover {
-    background: var(--purple);
-    color: white;
+    background: var(--navy);
+    color: var(--white);
 }
 
 
@@ -359,27 +574,34 @@ body {
 }
 
 .certificate-card {
-    background: white;
-    border: 1px solid #EEE5F8;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-bottom: 4px solid var(--navy-light);
     border-radius: 15px;
     padding: 23px;
     height: 100%;
     transition: 0.3s;
+
+    box-shadow: 0 4px 15px rgba(38,59,112,0.05);
 }
 
 .certificate-card:hover {
     transform: translateY(-4px);
-    box-shadow: 0 8px 25px rgba(23, 37, 84, 0.08);
+    border-bottom-color: var(--purple);
+
+    box-shadow: 0 8px 25px rgba(38,59,112,0.12);
 }
 
 .certificate-icon {
     width: 55px;
     height: 55px;
-    background: var(--pale-lavender);
-    color: var(--purple);
+    background: var(--light-blue);
+    color: var(--navy);
+
     display: flex;
     align-items: center;
     justify-content: center;
+
     border-radius: 12px;
     font-size: 27px;
     margin-bottom: 17px;
@@ -398,10 +620,14 @@ body {
 }
 
 .certificate-label {
-    color: #16A34A;
+    color: var(--navy);
     font-size: 12px;
     font-weight: bold;
     margin: 15px 0;
+}
+
+.certificate-label i {
+    color: var(--purple);
 }
 
 
@@ -410,8 +636,8 @@ body {
 ============================== */
 
 .certificate-placeholder {
-    background: #FAF7FE;
-    border: 1px dashed #C084FC;
+    background: var(--white);
+    border: 1px dashed #A5B4CC;
     border-radius: 12px;
     text-align: center;
     padding: 40px 20px;
@@ -419,7 +645,7 @@ body {
 
 .certificate-placeholder i {
     font-size: 43px;
-    color: var(--purple);
+    color: var(--navy);
     margin-bottom: 15px;
 }
 
@@ -440,8 +666,8 @@ body {
 ============================== */
 
 .information-box {
-    background: var(--pale-lavender);
-    border: 1px solid var(--light-lavender);
+    background: var(--light-blue);
+    border-left: 4px solid var(--navy-light);
     border-radius: 10px;
     padding: 17px;
     margin-top: 25px;
@@ -457,20 +683,73 @@ body {
 
 
 /* ==============================
+   DIVIDERS
+============================== */
+
+hr {
+    border-color: var(--border);
+    opacity: 1;
+}
+
+
+/* ==============================
+   LOGOUT BUTTON
+============================== */
+
+.logout-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    background: var(--white);
+    color: var(--navy);
+    border: 1px solid var(--white);
+
+    padding: 11px 22px;
+    border-radius: 8px;
+
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+
+    margin-top: 15px;
+    transition: 0.3s ease;
+}
+
+.logout-btn i {
+    color: var(--navy);
+    font-size: 17px;
+}
+
+.logout-btn:hover {
+    background: #E8ECF5;
+    color: var(--navy);
+    transform: translateY(-2px);
+}
+
+
+/* ==============================
    FOOTER
 ============================== */
 
 footer {
     background: var(--navy);
-    color: var(--light-lavender);
+    color: var(--white);
     text-align: center;
     padding: 22px 15px;
     margin-top: 35px;
     font-size: 13px;
+
+    border-top: 1px solid rgba(255,255,255,0.15);
 }
 
 footer p {
     margin-bottom: 5px;
+    color: var(--white);
+}
+
+footer small {
+    color: var(--white);
 }
 
 
@@ -500,4 +779,16 @@ footer p {
         padding: 18px;
     }
 
+    .summary-card {
+        padding: 18px;
+    }
+
+    .certificate-card {
+        padding: 18px;
+    }
+
+    .navbar-nav .nav-link {
+        margin-left: 0;
+        padding: 10px 0;
+    }
 }

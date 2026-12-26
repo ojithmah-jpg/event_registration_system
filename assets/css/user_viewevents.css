@@ -174,6 +174,112 @@ body {
     white-space: nowrap;
 }
 
+
+
+        /* =====================================
+           EVENT IMAGE
+        ===================================== */
+
+        .event-image-container {
+
+            width: 100%;
+            height: 210px;
+            overflow: hidden;
+            position: relative;
+            background: #f0edfa;
+
+        }
+
+        .event-image {
+
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.4s ease;
+
+        }
+
+        .event-card:hover .event-image {
+
+            transform: scale(1.05);
+
+        }
+
+        .event-image-placeholder {
+
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #777;
+            font-size: 16px;
+            background: #f0edfa;
+
+        }
+
+        .event-card {
+
+            overflow: hidden;
+
+        }
+
+
+        /* =====================================
+           PREMIUM TICKET PRICE BANNER
+        ===================================== */
+
+        .ticket-price-banner {
+
+            background: #172554;
+            padding: 16px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-top: 18px;
+            border-radius: 12px;
+
+        }
+
+        .ticket-price-details {
+
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+
+        }
+
+        .ticket-price-label {
+
+            color: #D8B4FE;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+
+        }
+
+        .ticket-price-value {
+
+            color: #FFFFFF;
+            font-size: 21px;
+            font-weight: 700;
+
+        }
+
+        .ticket-icon {
+
+            width: 45px;
+            height: 45px;
+            background: rgba(168, 85, 247, 0.2);
+            color: #D8B4FE;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            font-size: 23px;
+
+        }
 /* EVENT CARD */
 
 .event-card {
@@ -227,7 +333,60 @@ body {
     font-weight: 700;
     background: var(--light-purple);
 }
+ /* =====================================
+           PREMIUM TICKET PRICE BANNER
+        ===================================== */
 
+        .ticket-price-banner {
+
+            background: #172554;
+            padding: 16px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-top: 18px;
+            border-radius: 12px;
+
+        }
+
+        .ticket-price-details {
+
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+
+        }
+
+        .ticket-price-label {
+
+            color: #D8B4FE;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+
+        }
+
+        .ticket-price-value {
+
+            color: #FFFFFF;
+            font-size: 21px;
+            font-weight: 700;
+
+        }
+
+        .ticket-icon {
+
+            width: 45px;
+            height: 45px;
+            background: rgba(168, 85, 247, 0.2);
+            color: #D8B4FE;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            font-size: 23px;
+
+        }
 /* CARD HEADER */
 
 .event-card-header {

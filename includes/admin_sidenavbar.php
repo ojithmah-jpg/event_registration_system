@@ -1,13 +1,13 @@
-
 <!-- EVENTIQ ADMIN SIDEBAR -->
 
 <link rel="stylesheet"
-href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
 
 <link rel="stylesheet"
-href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 
-<link rel="stylesheet" href="../assets/css/admin_sidenavbar.css">
+<link rel="stylesheet"
+    href="/event-registration-system/assets/css/admin_sidenavbar.css?v=2">
 
 <aside class="admin-sidebar" id="adminSidebar">
 
@@ -34,14 +34,14 @@ href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.m
 
         <nav class="sidebar-navigation">
 
-            <a href="/event-registration-system/admin/admin_dashboard.php"class="sidebar-link active">
+            <a href="/event-registration-system/admin/admin_dashboard.php" class="sidebar-link active">
                 <i class="bi bi-grid-1x2-fill"></i>
                 <span>Dashboard</span>
             </a>
-<a href="/event-registration-system/admin/admin_createevent.php" class="sidebar-link">
-    <i class="bi bi-qr-code-scan"></i>
-    <span>Manage Event</span>
-</a>
+            <a href="/event-registration-system/admin/admin_createevent.php" class="sidebar-link">
+                <i class="bi bi-qr-code-scan"></i>
+                <span>Manage Event</span>
+            </a>
             <a href="/event-registration-system/admin/admin_viewregistration.php" class="sidebar-link">
                 <i class="bi bi-clipboard-check"></i>
                 <span>Registrations</span>
@@ -52,24 +52,17 @@ href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.m
                 <span>Participants</span>
             </a>
 
-            
 
-<a href="/event-registration-system/admin/admin_qrscanner.php" class="sidebar-link">
-    <i class="bi bi-qr-code-scan"></i>
-    <span>QR Attendance</span>
-</a>
 
-<a href="/event-registration-system/admin/admin_generatecert.php" class="sidebar-link">
-                <i class="bi bi-award"></i>
-                <span>Certificates Generation</span>
+            <a href="/event-registration-system/admin/admin_qrscanner.php" class="sidebar-link">
+                <i class="bi bi-qr-code-scan"></i>
+                <span>QR Attendance</span>
             </a>
 
-
-<a href="/event-registration-system/admin/admin_certificate.php" class="sidebar-link">
+            <a href="/event-registration-system/admin/admin_special_awards.php" class="sidebar-link">
                 <i class="bi bi-award"></i>
-                <span>Certificates</span>
+                <span>Special Awards</span>
             </a>
-
             <a href="/event-registration-system/admin/admin_summery.php" class="sidebar-link">
                 <i class="bi bi-bar-chart-line"></i>
                 <span>Reports & Analytics</span>
@@ -81,7 +74,7 @@ href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.m
 
         <nav class="sidebar-navigation">
 
-           
+
 
             <a href="/event-registration-system/admin/admin_help.php" class="sidebar-link">
                 <i class="bi bi-question-circle"></i>
@@ -104,9 +97,9 @@ href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.m
             <span>System Admin</span>
         </div>
 
-        <a href="admin_login.php" class="logout-btn" title="Logout">
-    <i class="bi bi-box-arrow-right"></i>
-</a>
+        <a href="/event-registration-system/admin/admin_logout.php" class="logout-btn" title="Logout">
+            <i class="bi bi-box-arrow-right"></i>
+        </a>
     </div>
 
 </aside>
@@ -118,4 +111,4 @@ href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.m
 
 <div class="sidebar-overlay" id="sidebarOverlay"></div>
 
-<script src="../assets/js/admin-sidebar.js"></script>
+<script src="/event-registration-system/assets/js/sidenavbar.js"></script>

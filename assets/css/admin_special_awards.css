@@ -1,0 +1,881 @@
+
+/* ==========================================
+   EVENTIQ SPECIAL AWARDS PAGE
+   Medium | Responsive
+   Page: Navy Blue | White
+   Certificate: Navy | Gold | White
+========================================== */
+
+:root {
+    --navy: #172554;
+    --purple: #7048E8;
+    --white: #FFFFFF;
+    --background: #F4F6FB;
+    --border: #E2E6F0;
+    --text: #172554;
+    --muted: #778198;
+
+    --gold: #D6AD48;
+    --gold-light: #E8C76A;
+    --gold-dark: #B58A2B;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--background);
+    color: var(--navy);
+    font-family: Arial, sans-serif;
+}
+
+/* ==========================================
+   MAIN PAGE
+========================================== */
+
+.special-awards-page {
+    width: calc(100% - 280px);
+    max-width: 1100px;
+    margin-left: 280px;
+    padding: 28px 30px;
+}
+
+/* ==========================================
+   PAGE HEADING
+========================================== */
+
+.page-heading {
+    margin-bottom: 22px;
+}
+
+.page-label {
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+    color: var(--navy);
+}
+
+.page-heading h2 {
+    color: var(--navy);
+    font-weight: 800;
+    font-size: 32px;
+    margin: 7px 0;
+}
+
+.page-heading p {
+    color: var(--navy);
+    font-size: 16px;
+    font-weight: 400;
+    margin: 0;
+}
+
+/* ==========================================
+   CARDS
+========================================== */
+
+.award-card,
+.preview-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 11px;
+    padding: 23px;
+    box-shadow: 0 4px 16px rgba(23, 37, 84, 0.05);
+    margin-bottom: 22px;
+}
+
+/* ==========================================
+   CARD HEADING
+========================================== */
+
+.card-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 20px;
+}
+
+.heading-icon {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+    border-radius: 9px;
+    background: #EEF1F8;
+    color: var(--navy);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+}
+
+.card-heading h4 {
+    color: var(--navy);
+    font-size: 21px;
+    font-weight: 750;
+    margin: 0 0 4px;
+}
+
+.card-heading p {
+    color: var(--navy);
+    font-size: 14px;
+    font-weight: 400;
+    margin: 0;
+}
+
+/* ==========================================
+   FORM
+========================================== */
+
+.section-title {
+    color: var(--navy);
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 14px;
+}
+
+.section-title i {
+    color: var(--navy);
+    margin-right: 6px;
+}
+
+.form-label {
+    font-size: 14px;
+    font-weight: 650;
+    color: var(--navy);
+    margin-bottom: 6px;
+}
+
+.form-control,
+.form-select {
+    min-height: 40px;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    font-size: 14px;
+    color: var(--navy);
+    padding: 8px 11px;
+}
+
+.form-control::placeholder {
+    color: var(--muted);
+}
+
+textarea.form-control {
+    min-height: 82px;
+    resize: vertical;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--navy);
+    box-shadow: 0 0 0 3px rgba(23, 37, 84, 0.10);
+}
+
+/* ==========================================
+   FORM BUTTONS
+========================================== */
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 24px;
+    padding-top: 18px;
+    border-top: 1px solid var(--border);
+}
+
+.btn-preview,
+.btn-save {
+    border: none;
+    border-radius: 7px;
+    padding: 10px 16px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.btn-preview {
+    background: var(--white);
+    border: 1px solid var(--navy);
+    color: var(--navy);
+}
+
+.btn-save {
+    background: var(--navy);
+    color: var(--white);
+}
+
+.btn-save:hover {
+    background: #101B40;
+}
+
+.btn-preview:hover {
+    background: #EEF1F8;
+}
+
+/* ==========================================
+   PREVIEW HEADER
+========================================== */
+
+.preview-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 17px;
+}
+
+.preview-heading h4 {
+    color: var(--navy);
+    font-size: 21px;
+    font-weight: 750;
+    margin: 0;
+}
+
+.preview-heading h4 i {
+    color: var(--navy);
+}
+
+.preview-heading span {
+    color: var(--navy);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.preview-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.btn-download {
+    background: var(--navy);
+    color: var(--white);
+    border: none;
+    padding: 9px 15px;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-download:hover {
+    background: #101B40;
+}
+
+/* ==========================================
+   CERTIFICATE WRAPPER
+========================================== */
+
+.certificate-wrapper {
+    background: #F4F5FA;
+    padding: 16px;
+    border-radius: 9px;
+    overflow-x: auto;
+}
+
+/* ==========================================
+   CERTIFICATE MAIN DESIGN
+   ORIGINAL COLOURS PRESERVED
+========================================== */
+
+.certificate {
+    width: 100%;
+    min-width: 850px;
+    min-height: 550px;
+    position: relative;
+    overflow: hidden;
+
+    background: linear-gradient(
+        115deg,
+        #172B53 0%,
+        #10234B 55%,
+        #091A3C 100%
+    );
+
+    border: 9px solid #FFFFFF;
+    outline: 2px solid var(--gold);
+    outline-offset: -18px;
+
+    padding: 35px 45px 25px;
+
+    color: var(--gold);
+    text-align: center;
+}
+
+.certificate-inner {
+    position: relative;
+    min-height: 480px;
+    z-index: 1;
+}
+
+/* ==========================================
+   DECORATIVE BACKGROUND
+========================================== */
+
+.certificate::before {
+    content: "";
+    position: absolute;
+    top: -100px;
+    right: 70px;
+    width: 110px;
+    height: 800px;
+    border-left: 7px solid rgba(214, 173, 72, 0.75);
+    border-right: 1px solid rgba(214, 173, 72, 0.15);
+    transform: rotate(9deg);
+    pointer-events: none;
+}
+
+.certificate::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 190px;
+    height: 100%;
+    background: linear-gradient(
+        110deg,
+        transparent,
+        rgba(255,255,255,0.035)
+    );
+    pointer-events: none;
+}
+
+/* ==========================================
+   EVENTIQ BRAND
+========================================== */
+
+.certificate-brand {
+    color: var(--gold);
+    margin-bottom: 25px;
+}
+
+.brand-symbol {
+    font-size: 29px;
+    margin-bottom: 2px;
+    color: var(--gold);
+}
+
+.certificate-brand h2 {
+    font-size: 29px;
+    font-weight: 900;
+    letter-spacing: 5px;
+    margin: 0;
+    color: var(--gold);
+}
+
+.certificate-brand p {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-top: 7px;
+    color: var(--gold-light);
+}
+
+/* ==========================================
+   CERTIFICATE TITLE
+========================================== */
+
+.certificate-title-section h1 {
+    font-family: Georgia, serif;
+    font-size: 45px;
+    font-weight: bold;
+    color: var(--gold);
+    margin: 0;
+}
+
+.certificate-title-section h3 {
+    font-size: 17px;
+    font-weight: 400;
+    letter-spacing: 5px;
+    color: var(--gold-light);
+    margin: 0 0 23px;
+}
+
+.certificate-title-section p {
+    color: var(--gold-light);
+    font-size: 13px;
+    letter-spacing: 1.5px;
+    margin-bottom: 15px;
+}
+
+/* ==========================================
+   RECIPIENT NAME
+========================================== */
+
+.certificate-recipient {
+    font-family: "Brush Script MT", cursive;
+    font-style: italic;
+    font-size: 39px;
+    font-weight: bold;
+    color: var(--gold-light);
+    padding: 0 20px 5px;
+    margin: 0 auto;
+    border: none;
+}
+
+.recipient-line {
+    width: 65%;
+    height: 2px;
+    background: var(--gold);
+    margin: 0 auto 18px;
+}
+
+/* ==========================================
+   ACHIEVEMENT DETAILS
+========================================== */
+
+.certificate-description {
+    font-size: 13px;
+    color: var(--gold-light);
+    margin: 8px 0;
+}
+
+.certificate-event {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    color: var(--gold);
+    font-weight: bold;
+    margin: 8px 0;
+    letter-spacing: 1px;
+}
+
+.certificate-achievement {
+    color: var(--gold-light);
+    font-size: 13px;
+    max-width: 600px;
+    margin: 10px auto;
+    line-height: 1.5;
+}
+
+/* ==========================================
+   EVENT INFORMATION
+========================================== */
+
+.certificate-event-details {
+    color: var(--gold-light);
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+.certificate-event-details strong {
+    color: var(--gold);
+    margin-left: 4px;
+}
+
+/* ==========================================
+   AWARD MEDAL
+========================================== */
+
+.award-medal {
+    position: absolute;
+    top: 105px;
+    right: 55px;
+    width: 125px;
+    height: 145px;
+    z-index: 3;
+}
+
+.award-medal::before {
+    content: "";
+    position: absolute;
+    top: -115px;
+    left: 50%;
+    width: 3px;
+    height: 125px;
+    background: var(--gold);
+    transform: rotate(12deg);
+    transform-origin: bottom;
+}
+
+.medal-circle {
+    position: relative;
+    width: 115px;
+    height: 115px;
+    margin: auto;
+    border: 7px solid var(--gold);
+    outline: 2px solid var(--gold-light);
+    border-radius: 50%;
+    background: #172B53;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    color: var(--gold);
+    box-shadow: 0 3px 12px rgba(0,0,0,0.3);
+}
+
+.medal-circle i {
+    font-size: 27px;
+    margin-bottom: 5px;
+    color: var(--gold);
+}
+
+.medal-circle strong,
+.medal-circle span {
+    font-size: 11px;
+    letter-spacing: 1px;
+    color: var(--gold);
+}
+
+.medal-stars {
+    font-size: 13px;
+    margin-top: 5px;
+    letter-spacing: 2px;
+    color: var(--gold-light);
+}
+
+/* ==========================================
+   CERTIFICATE FOOTER
+========================================== */
+
+.certificate-footer {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1.1fr 0.7fr 1.25fr 1.1fr;
+    align-items: end;
+    gap: 14px;
+    margin-top: 38px;
+    padding-top: 10px;
+}
+
+/* ==========================================
+   SIGNATURE
+========================================== */
+
+.certificate-signature {
+    min-width: 0;
+    text-align: center;
+    color: var(--gold);
+}
+
+.signature-handwritten {
+    min-height: 32px;
+    font-family: "Brush Script MT", cursive;
+    font-style: italic;
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--gold-light);
+    white-space: nowrap;
+}
+
+.signature-line {
+    width: 100%;
+    border-top: 1px solid var(--gold);
+    margin: 3px auto 8px;
+}
+
+.certificate-signature strong {
+    display: block;
+    font-size: 10px;
+    color: var(--gold);
+    white-space: nowrap;
+}
+
+.certificate-signature span {
+    display: block;
+    color: var(--gold-light);
+    font-size: 9px;
+    margin-top: 5px;
+}
+
+/* ==========================================
+   QR CODE
+========================================== */
+
+.certificate-qr {
+    position: relative;
+    right: auto;
+    bottom: auto;
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    justify-self: center;
+    align-self: end;
+    gap: 5px;
+    text-align: center;
+    z-index: 5;
+}
+
+.certificate-qr img {
+    display: block;
+    width: 95px;
+    height: 95px;
+    object-fit: contain;
+    padding: 5px;
+    background: #FFFFFF;
+    border: 1px solid var(--gold);
+    border-radius: 5px;
+    image-rendering: pixelated;
+}
+
+.certificate-qr strong {
+    display: block;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    color: var(--gold-light);
+    white-space: nowrap;
+}
+
+.certificate-qr span {
+    display: block;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: var(--gold-light);
+}
+
+/* ==========================================
+   CERTIFICATE DETAILS
+========================================== */
+
+.certificate-details {
+    text-align: center;
+    color: var(--gold-light);
+    min-width: 0;
+}
+
+.certificate-details p {
+    font-size: 10px;
+    margin: 5px 0;
+    overflow-wrap: anywhere;
+    color: var(--gold-light);
+}
+
+.certificate-details strong {
+    color: var(--gold);
+}
+
+/* ==========================================
+   TABLET RESPONSIVE
+========================================== */
+
+@media (max-width: 1100px) {
+
+    .special-awards-page {
+        width: calc(100% - 250px);
+        margin-left: 250px;
+        padding: 25px 20px;
+    }
+
+    .certificate-wrapper {
+        padding: 12px;
+    }
+}
+
+/* ==========================================
+   MOBILE / SIDEBAR RESPONSIVE
+========================================== */
+
+@media (max-width: 992px) {
+
+    .special-awards-page {
+        width: 100%;
+        margin-left: 0;
+        padding: 24px 20px;
+    }
+
+    .award-card,
+    .preview-card {
+        padding: 20px;
+    }
+}
+
+/* ==========================================
+   SMALL TABLETS
+========================================== */
+
+@media (max-width: 768px) {
+
+    .special-awards-page {
+        padding: 22px 16px;
+    }
+
+    .page-heading h2 {
+        font-size: 27px;
+        font-weight: 800;
+    }
+
+    .certificate-wrapper {
+        padding: 10px;
+    }
+
+    .certificate {
+        min-width: 850px;
+    }
+
+    .preview-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .preview-actions {
+        flex-wrap: wrap;
+    }
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 576px) {
+
+    .special-awards-page {
+        padding: 18px 12px;
+    }
+
+    .award-card,
+    .preview-card {
+        padding: 16px 13px;
+        border-radius: 9px;
+    }
+
+    .page-heading {
+        margin-bottom: 17px;
+    }
+
+    .page-heading h2 {
+        font-size: 26px;
+        font-weight: 800;
+    }
+
+    .page-heading p {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .card-heading h4 {
+        font-size: 19px;
+    }
+
+    .card-heading p {
+        font-size: 14px;
+    }
+
+    .form-actions {
+        flex-direction: column;
+        gap: 9px;
+    }
+
+    .form-actions button {
+        width: 100%;
+    }
+
+    .preview-heading {
+        gap: 10px;
+    }
+
+    .preview-heading h4 {
+        font-size: 19px;
+    }
+
+    .preview-actions {
+        width: 100%;
+    }
+
+    .btn-download {
+        width: 100%;
+    }
+
+    .certificate-wrapper {
+        padding: 8px;
+    }
+}
+
+/* ==========================================
+   PRINT / SAVE AS PDF
+========================================== */
+
+@media print {
+
+    @page {
+        size: A4 landscape;
+        margin: 0;
+    }
+
+    body {
+        margin: 0 !important;
+        padding: 0 !important;
+        background: #FFFFFF !important;
+    }
+
+    body * {
+        visibility: hidden;
+    }
+
+    #previewSection,
+    #previewSection * {
+        visibility: visible;
+    }
+
+    #previewSection {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 297mm;
+        height: 210mm;
+        margin: 0;
+        padding: 7mm;
+        background: #FFFFFF;
+        border: none;
+        box-shadow: none;
+    }
+
+    .page-heading,
+    .award-card,
+    .preview-heading,
+    .preview-actions {
+        display: none !important;
+    }
+
+    .preview-card {
+        display: block;
+        width: 100%;
+        height: 100%;
+        padding: 0;
+        border: none;
+        box-shadow: none;
+        margin: 0;
+    }
+
+    .certificate-wrapper {
+        width: 100%;
+        height: 100%;
+        padding: 0;
+        overflow: visible;
+        background: #FFFFFF;
+    }
+
+    .certificate {
+        width: 100%;
+        min-width: 0;
+        height: 196mm;
+        min-height: 0;
+        padding: 25px 40px;
+        border: 9px solid #FFFFFF;
+        outline: 2px solid var(--gold);
+        outline-offset: -18px;
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+        break-inside: avoid;
+    }
+
+    .certificate-inner {
+        min-height: 100%;
+    }
+
+    .award-medal {
+        right: 55px;
+    }
+}

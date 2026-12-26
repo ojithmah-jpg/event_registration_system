@@ -6,15 +6,10 @@ document.addEventListener("DOMContentLoaded", function () {
     // =====================================
 
     const form = document.getElementById("eventForm");
-
     const eventDate = document.getElementById("event_date");
-
     const deadline = document.getElementById("registration_deadline");
-
     const eventImage = document.getElementById("event_image");
-
     const imagePreview = document.getElementById("imagePreview");
-
 
     // =====================================
     // DATE VALIDATION
@@ -35,14 +30,10 @@ document.addEventListener("DOMContentLoaded", function () {
             );
 
         }
-
     }
 
-
     eventDate.addEventListener("change", validateDates);
-
     deadline.addEventListener("change", validateDates);
-
 
     // =====================================
     // EVENT IMAGE PREVIEW
@@ -54,28 +45,27 @@ document.addEventListener("DOMContentLoaded", function () {
 
             const file = this.files[0];
 
-            // Hide previous preview
-            imagePreview.style.display = "none";
+            // HIDE PREVIOUS PREVIEW
 
+            imagePreview.style.display = "none";
             imagePreview.src = "";
 
             eventImage.setCustomValidity("");
-
 
             if (!file) {
                 return;
             }
 
+            // ALLOWED IMAGE TYPES
 
-            // Allowed image types
             const allowedTypes = [
                 "image/jpeg",
                 "image/png",
                 "image/webp"
             ];
 
+            // VALIDATE IMAGE TYPE
 
-            // Validate image type
             if (!allowedTypes.includes(file.type)) {
 
                 eventImage.setCustomValidity(
@@ -83,14 +73,13 @@ document.addEventListener("DOMContentLoaded", function () {
                 );
 
                 eventImage.reportValidity();
-
                 eventImage.value = "";
 
                 return;
             }
 
+            // VALIDATE IMAGE SIZE (5MB)
 
-            // Validate image size (5MB)
             const maxSize = 5 * 1024 * 1024;
 
             if (file.size > maxSize) {
@@ -100,22 +89,20 @@ document.addEventListener("DOMContentLoaded", function () {
                 );
 
                 eventImage.reportValidity();
-
                 eventImage.value = "";
 
                 return;
             }
 
+            // DISPLAY IMAGE PREVIEW
 
-            // Display image preview
             const imageURL = URL.createObjectURL(file);
 
             imagePreview.src = imageURL;
-
             imagePreview.style.display = "block";
 
+            // RELEASE TEMPORARY BROWSER URL
 
-            // Release temporary browser URL
             imagePreview.onload = function () {
 
                 URL.revokeObjectURL(imageURL);
@@ -123,9 +110,7 @@ document.addEventListener("DOMContentLoaded", function () {
             };
 
         });
-
     }
-
 
     // =====================================
     // FORM VALIDATION
@@ -138,25 +123,20 @@ document.addEventListener("DOMContentLoaded", function () {
         if (!form.checkValidity()) {
 
             event.preventDefault();
-
             event.stopPropagation();
 
             form.classList.add("was-validated");
 
+            // FOCUS FIRST INVALID FIELD
 
-            // Focus first invalid field
             const firstInvalid = form.querySelector(":invalid");
 
             if (firstInvalid) {
-
                 firstInvalid.focus();
-
             }
 
         }
-
     });
-
 
     // =====================================
     // CLEAR FORM VALIDATION
@@ -169,15 +149,13 @@ document.addEventListener("DOMContentLoaded", function () {
             form.classList.remove("was-validated");
 
             deadline.setCustomValidity("");
-
             eventImage.setCustomValidity("");
 
+            // CLEAR IMAGE PREVIEW
 
-            // Clear image preview
             if (imagePreview) {
 
                 imagePreview.src = "";
-
                 imagePreview.style.display = "none";
 
             }

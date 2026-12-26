@@ -1,10 +1,11 @@
 
 /* =========================================
    EVENTIQ - USER SIGNUP PAGE
-   Modern & Professional Design
+   Medium-Large Professional Design
 ========================================= */
 
 /* ROOT VARIABLES */
+
 :root {
     --navy: #172554;
     --navy-light: #243B73;
@@ -22,6 +23,7 @@
 }
 
 /* GENERAL RESET */
+
 * {
     margin: 0;
     padding: 0;
@@ -52,7 +54,7 @@ body {
 .signup-left {
     width: 43%;
     min-height: 100vh;
-    padding: 45px 7%;
+    padding: 42px 6%;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -74,23 +76,23 @@ body {
 .signup-left::before {
     content: "";
     position: absolute;
-    width: 350px;
-    height: 350px;
+    width: 320px;
+    height: 320px;
     border-radius: 50%;
     background: rgba(255,255,255,0.06);
-    top: -120px;
-    right: -130px;
+    top: -110px;
+    right: -120px;
 }
 
 .signup-left::after {
     content: "";
     position: absolute;
-    width: 280px;
-    height: 280px;
+    width: 250px;
+    height: 250px;
     border-radius: 50%;
     background: rgba(255,255,255,0.05);
-    bottom: -100px;
-    left: -100px;
+    bottom: -90px;
+    left: -90px;
 }
 
 /* BRAND LOGO */
@@ -98,23 +100,23 @@ body {
 .brand-logo {
     display: flex;
     align-items: center;
-    gap: 12px;
+    gap: 11px;
     position: relative;
     z-index: 2;
 }
 
 .brand-logo span {
-    width: 43px;
-    height: 43px;
+    width: 42px;
+    height: 42px;
     display: flex;
     align-items: center;
     justify-content: center;
 
     background: var(--white);
     color: var(--purple);
-    border-radius: 12px;
+    border-radius: 11px;
 
-    font-size: 25px;
+    font-size: 24px;
     font-weight: 800;
 
     box-shadow: 0 5px 15px rgba(0,0,0,0.15);
@@ -123,7 +125,7 @@ body {
 .brand-logo h2 {
     font-size: 23px;
     font-weight: 800;
-    letter-spacing: 2px;
+    letter-spacing: 1.7px;
     color: var(--white);
 }
 
@@ -132,8 +134,8 @@ body {
 .left-content {
     position: relative;
     z-index: 2;
-    max-width: 440px;
-    margin: 45px 0;
+    max-width: 420px;
+    margin: 35px 0;
 }
 
 .welcome-tag {
@@ -141,7 +143,7 @@ body {
     align-items: center;
     gap: 8px;
 
-    padding: 9px 16px;
+    padding: 8px 15px;
     border-radius: 30px;
 
     background: rgba(255,255,255,0.12);
@@ -149,19 +151,19 @@ body {
 
     font-size: 11px;
     font-weight: 700;
-    letter-spacing: 1.5px;
+    letter-spacing: 1.3px;
     color: #E9D5FF;
 }
 
 .welcome-tag i {
-    font-size: 15px;
+    font-size: 14px;
 }
 
 .left-content h1 {
-    font-size: clamp(34px, 4vw, 48px);
+    font-size: clamp(34px, 3.5vw, 44px);
     line-height: 1.2;
     font-weight: 800;
-    margin: 25px 0 18px;
+    margin: 23px 0 16px;
     color: var(--white);
 }
 
@@ -170,10 +172,10 @@ body {
 }
 
 .left-content > p {
-    font-size: 15px;
-    line-height: 1.8;
+    font-size: 14px;
+    line-height: 1.75;
     color: #DDD6FE;
-    margin-bottom: 35px;
+    margin-bottom: 30px;
 }
 
 /* BENEFITS */
@@ -181,14 +183,14 @@ body {
 .benefit {
     display: flex;
     align-items: center;
-    gap: 16px;
-    margin-bottom: 24px;
+    gap: 15px;
+    margin-bottom: 21px;
 }
 
 .benefit-icon {
-    width: 48px;
-    height: 48px;
-    min-width: 48px;
+    width: 46px;
+    height: 46px;
+    min-width: 46px;
 
     display: flex;
     align-items: center;
@@ -196,16 +198,16 @@ body {
 
     background: rgba(255,255,255,0.13);
     border: 1px solid rgba(255,255,255,0.15);
-    border-radius: 13px;
+    border-radius: 12px;
 }
 
 .benefit-icon i {
-    font-size: 22px;
+    font-size: 21px;
     color: #E9D5FF;
 }
 
 .benefit h4 {
-    font-size: 15px;
+    font-size: 14px;
     font-weight: 700;
     margin-bottom: 5px;
     color: var(--white);
@@ -233,7 +235,7 @@ body {
 .signup-right {
     width: 57%;
     min-height: 100vh;
-    padding: 45px 30px;
+    padding: 35px 30px;
 
     display: flex;
     align-items: center;
@@ -252,16 +254,16 @@ body {
 
 .signup-card {
     width: 100%;
-    max-width: 440px;
+    max-width: 420px;
 
-    padding: 38px 40px;
+    padding: 34px 36px;
 
     background: var(--white);
     border: 1px solid #F0EAF8;
-    border-radius: 20px;
+    border-radius: 18px;
 
     box-shadow:
-        0 15px 45px rgba(30, 27, 75, 0.08);
+        0 15px 40px rgba(30, 27, 75, 0.09);
 }
 
 /* =========================================
@@ -269,7 +271,7 @@ body {
 ========================================= */
 
 .signup-heading {
-    margin-bottom: 27px;
+    margin-bottom: 23px;
 }
 
 .heading-label {
@@ -277,15 +279,15 @@ body {
     color: var(--purple);
     font-size: 11px;
     font-weight: 800;
-    letter-spacing: 2px;
-    margin-bottom: 10px;
+    letter-spacing: 1.8px;
+    margin-bottom: 9px;
 }
 
 .signup-heading h2 {
-    font-size: 29px;
+    font-size: 27px;
     font-weight: 800;
     color: var(--navy);
-    margin-bottom: 8px;
+    margin-bottom: 7px;
 }
 
 .signup-heading p {
@@ -299,9 +301,9 @@ body {
 ========================================= */
 
 .alert {
-    padding: 12px 14px;
+    padding: 11px 13px;
     border-radius: 9px;
-    margin-bottom: 20px;
+    margin-bottom: 17px;
 
     display: flex;
     align-items: center;
@@ -331,12 +333,12 @@ body {
 ========================================= */
 
 .form-group {
-    margin-bottom: 19px;
+    margin-bottom: 17px;
 }
 
 .form-group label {
     display: block;
-    margin-bottom: 8px;
+    margin-bottom: 7px;
 
     font-size: 13px;
     font-weight: 700;
@@ -353,9 +355,9 @@ body {
 
 .input-box > i {
     position: absolute;
-    left: 15px;
+    left: 14px;
 
-    font-size: 17px;
+    font-size: 16px;
     color: #9CA3AF;
 
     transition: 0.3s;
@@ -363,12 +365,12 @@ body {
 
 .input-box input {
     width: 100%;
-    height: 49px;
+    height: 47px;
 
-    padding: 0 15px 0 44px;
+    padding: 0 14px 0 42px;
 
     border: 1.5px solid var(--border);
-    border-radius: 10px;
+    border-radius: 9px;
 
     background: #FFFFFF;
 
@@ -393,7 +395,7 @@ body {
     border-color: var(--purple);
     background: #FEFCFF;
 
-    box-shadow: 0 0 0 4px rgba(124,58,237,0.10);
+    box-shadow: 0 0 0 3px rgba(124,58,237,0.10);
 }
 
 .input-box:focus-within > i {
@@ -406,7 +408,7 @@ body {
 
 .signup-btn {
     width: 100%;
-    height: 50px;
+    height: 48px;
 
     display: flex;
     align-items: center;
@@ -416,7 +418,7 @@ body {
     margin-top: 8px;
 
     border: none;
-    border-radius: 10px;
+    border-radius: 9px;
 
     background: linear-gradient(
         110deg,
@@ -438,7 +440,7 @@ body {
 }
 
 .signup-btn i {
-    font-size: 17px;
+    font-size: 16px;
     transition: transform 0.3s ease;
 }
 
@@ -467,8 +469,8 @@ body {
 ========================================= */
 
 .login-link {
-    margin-top: 25px;
-    padding-top: 20px;
+    margin-top: 22px;
+    padding-top: 17px;
 
     border-top: 1px solid #F1F0F5;
 
@@ -510,11 +512,12 @@ body {
     }
 
     .signup-card {
-        padding: 32px 28px;
+        max-width: 410px;
+        padding: 30px 28px;
     }
 
     .left-content h1 {
-        font-size: 36px;
+        font-size: 34px;
     }
 }
 
@@ -531,12 +534,12 @@ body {
     }
 
     .left-content {
-        margin: 35px 0 20px;
+        margin: 30px 0 20px;
         max-width: 100%;
     }
 
     .left-content h1 {
-        font-size: 35px;
+        font-size: 34px;
     }
 
     .left-content > p {
@@ -554,11 +557,12 @@ body {
     .signup-right {
         width: 100%;
         min-height: auto;
-        padding: 45px 20px;
+        padding: 35px 20px;
     }
 
     .signup-card {
-        max-width: 480px;
+        max-width: 450px;
+        padding: 32px 28px;
     }
 }
 
@@ -573,27 +577,27 @@ body {
     }
 
     .left-content h1 {
-        font-size: 31px;
+        font-size: 30px;
     }
 
     .signup-right {
-        padding: 30px 15px;
+        padding: 28px 15px;
     }
 
     .signup-card {
-        padding: 28px 21px;
+        padding: 27px 21px;
         border-radius: 15px;
     }
 
     .signup-heading h2 {
-        font-size: 25px;
+        font-size: 24px;
     }
 
     .input-box input {
-        height: 47px;
+        height: 45px;
     }
 
     .signup-btn {
-        height: 48px;
+        height: 46px;
     }
 }

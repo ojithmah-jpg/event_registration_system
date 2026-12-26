@@ -1,0 +1,11 @@
+:root {
+    --navy: #172554;
+    --navy-dark: #101B40;
+    --white: #FFFFFF;
+    --background: #F5F7FB;
+    --border: #E2E8F0;
+}
+* {
+    box-sizing: border-box;
+}
+

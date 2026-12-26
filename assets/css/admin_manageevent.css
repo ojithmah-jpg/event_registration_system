@@ -1,16 +1,21 @@
-
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* =====================================
+   EVENTIQ EVENT MANAGEMENT
+   NAVY BLUE | WHITE ONLY
+===================================== */
 
 :root {
     --navy: #172554;
-    --purple: #6246EA;
-    --purple-dark: #5035D5;
-    --light-purple: #F3E8FF;
-    --background: #FAF9FF;
+    --navy-dark: #101B40;
+    --navy-medium: #253B70;
+    --navy-light: #E8EDF7;
+    --navy-soft: #F1F4FA;
+    --background: #F4F6FB;
     --white: #FFFFFF;
-    --text: #475569;
+    --text: #25324B;
     --muted: #64748B;
-    --border: #E5E7EB;
+    --border: #DCE2ED;
 }
 
 * {
@@ -43,22 +48,24 @@ body {
 }
 
 .page-label {
-    color: var(--purple);
-    font-size: 11px;
+    color: var(--navy);
+    font-size: 13px;
     font-weight: 800;
     letter-spacing: 1.5px;
 }
 
 .page-header h2 {
     color: var(--navy);
-    font-size: 29px;
+    font-size: 32px;
     font-weight: 800;
     margin: 8px 0;
 }
 
 .page-header p {
-    color: var(--muted);
-    font-size: 14px;
+    color: var(--navy);
+    font-size: 16px;
+    font-weight: 600;
+    font-style: italic;
 }
 
 /* =====================================
@@ -68,7 +75,7 @@ body {
 .event-form-card,
 .event-table-card {
     background: var(--white);
-    border: none;
+    border: 1px solid var(--border);
     border-radius: 15px;
     box-shadow: 0 4px 20px rgba(23, 37, 84, 0.05);
     margin-bottom: 28px;
@@ -88,20 +95,20 @@ body {
     align-items: center;
     gap: 15px;
     padding-bottom: 22px;
-    border-bottom: 1px solid #EAEAF2;
+    border-bottom: 1px solid var(--border);
     margin-bottom: 25px;
 }
 
 .form-heading h4 {
     color: var(--navy);
-    font-size: 20px;
+    font-size: 21px;
     font-weight: 750;
     margin-bottom: 5px;
 }
 
 .form-heading p {
     color: var(--muted);
-    font-size: 13px;
+    font-size: 14px;
     margin: 0;
 }
 
@@ -109,8 +116,8 @@ body {
     width: 48px;
     height: 48px;
     border-radius: 12px;
-    background: var(--light-purple);
-    color: var(--purple);
+    background: var(--navy-light);
+    color: var(--white);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -123,28 +130,43 @@ body {
 
 .form-label {
     color: var(--navy);
-    font-size: 13px;
+    font-size: 14px;
     font-weight: 700;
     margin-bottom: 9px;
 }
 
 .form-control,
 .form-select {
+    width: 100%;
     min-height: 44px;
-    border: 1px solid #DCDCE8;
+    border: 1px solid var(--border);
     border-radius: 9px;
     padding: 10px 13px;
-    font-size: 13px;
+    font-size: 14px;
+    color: var(--text);
+    background: var(--white);
 }
 
 .form-control:focus,
 .form-select:focus {
-    border-color: var(--purple);
-    box-shadow: 0 0 0 3px rgba(98, 70, 234, 0.12);
+    border-color: var(--navy);
+    box-shadow: 0 0 0 3px rgba(23, 37, 84, 0.12);
 }
 
 textarea.form-control {
     min-height: 110px;
+}
+
+/* =====================================
+   FORM FIELD WIDTHS
+===================================== */
+
+.event-form-card .medium-field {
+    width: 50%;
+}
+
+.event-form-card .full-field {
+    width: 100%;
 }
 
 /* =====================================
@@ -177,13 +199,13 @@ textarea.form-control {
     justify-content: flex-end;
     align-items: center;
     gap: 12px;
-    border-top: 1px solid #EAEAF2;
+    border-top: 1px solid var(--border);
     padding-top: 22px;
     margin-top: 28px;
 }
 
 /* =====================================
-   ATTRACTIVE BUTTONS
+   BUTTONS
 ===================================== */
 
 .btn-update,
@@ -192,7 +214,7 @@ textarea.form-control {
     height: 43px;
     padding: 10px 18px;
     border-radius: 9px;
-    font-size: 13px;
+    font-size: 14px;
     font-weight: 700;
     display: inline-flex;
     justify-content: center;
@@ -205,30 +227,31 @@ textarea.form-control {
 /* UPDATE BUTTON */
 
 .btn-update {
-    background: linear-gradient(135deg, #6246EA, #5035D5);
-    color: white;
-    border: none;
-    box-shadow: 0 4px 10px rgba(98, 70, 234, 0.18);
+    background: var(--navy);
+    color: var(--white);
+    border: 1px solid var(--navy);
+    box-shadow: 0 4px 10px rgba(23, 37, 84, 0.18);
 }
 
 .btn-update:hover {
-    background: #452CC5;
-    color: white;
+    background: var(--navy-dark);
+    color: var(--white);
+    border-color: var(--navy-dark);
     transform: translateY(-2px);
-    box-shadow: 0 6px 14px rgba(98, 70, 234, 0.25);
+    box-shadow: 0 6px 14px rgba(23, 37, 84, 0.25);
 }
 
 /* CANCEL BUTTON */
 
 .btn-cancel {
-    background: #F1F5F9;
-    color: #475569;
-    border: 1px solid #E2E8F0;
+    background: var(--white);
+    color: var(--navy);
+    border: 1px solid var(--navy);
 }
 
 .btn-cancel:hover {
-    background: #E2E8F0;
-    color: var(--navy);
+    background: var(--navy-light);
+    color: var(--navy-dark);
     transform: translateY(-2px);
 }
 
@@ -238,7 +261,7 @@ textarea.form-control {
 
 .event-table-card h4 {
     color: var(--navy);
-    font-size: 19px;
+    font-size: 21px;
     font-weight: 750;
 }
 
@@ -249,15 +272,17 @@ textarea.form-control {
 .search-box {
     width: 260px;
     height: 42px;
-    border: 1px solid #E2E2ED;
+    border: 1px solid var(--border);
     border-radius: 9px;
     padding: 9px 13px;
-    font-size: 13px;
+    font-size: 14px;
+    color: var(--text);
 }
 
 .search-box:focus {
-    border-color: var(--purple);
-    box-shadow: 0 0 0 3px rgba(98, 70, 234, 0.10);
+    outline: none;
+    border-color: var(--navy);
+    box-shadow: 0 0 0 3px rgba(23, 37, 84, 0.10);
 }
 
 /* =====================================
@@ -270,9 +295,9 @@ textarea.form-control {
 }
 
 .table thead th {
-    background: #F3F0FF;
-    color: var(--navy);
-    font-size: 12px;
+    background: var(--navy);
+    color: var(--white);
+    font-size: 14px;
     font-weight: 750;
     padding: 16px 12px;
     white-space: nowrap;
@@ -281,32 +306,33 @@ textarea.form-control {
 
 .table tbody td {
     padding: 15px 12px;
-    font-size: 12px;
+    font-size: 14px;
     color: var(--text);
-    border-bottom: 1px solid #F0EFF5;
+    border-bottom: 1px solid var(--border);
     vertical-align: middle;
 }
 
 .table tbody tr:hover {
-    background: #FCFBFF;
+    background: var(--navy-soft);
 }
 
 .event-title {
     color: var(--navy);
+    font-size: 14px;
     font-weight: 700;
 }
 
 /* =====================================
-   CAPACITY BADGE
+   CAPACITY / PARTICIPANTS BADGE
 ===================================== */
 
 .capacity-badge {
     display: inline-block;
-    background: var(--light-purple);
-    color: var(--purple);
+    background: #E8EDF7 !important;
+    color: #172554 !important;
     padding: 6px 12px;
     border-radius: 20px;
-    font-size: 12px;
+    font-size: 13px;
     font-weight: 750;
 }
 
@@ -318,18 +344,25 @@ textarea.form-control {
     display: inline-block;
     padding: 6px 12px;
     border-radius: 20px;
-    font-size: 11px;
+    font-size: 13px;
     font-weight: 700;
 }
 
-.status-badge.active {
-    color: #15803D;
-    background: #DCFCE7;
+.status-badge.active,
+.status-badge.inactive {
+    color: var(--navy);
+    background: var(--navy-light);
 }
 
-.status-badge.inactive {
-    color: #B45309;
-    background: #FEF3C7;
+/* =====================================
+   TICKET PRICE
+===================================== */
+
+.ticket-price {
+    color: var(--navy);
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
 }
 
 /* =====================================
@@ -352,42 +385,43 @@ textarea.form-control {
     align-items: center;
     gap: 6px;
     border-radius: 8px;
-    font-size: 12px;
+    font-size: 14px;
     font-weight: 700;
     border: 1px solid transparent;
     text-decoration: none;
     transition: all 0.25s ease;
 }
 
-/* EDIT */
+/* EDIT BUTTON */
 
-.action-buttons .btn-edit {
-    background: #EEF2FF;
-    color: #4338CA;
-    border-color: #C7D2FE;
+.action-buttons .btn-edit,
+.action-buttons .btn-edit:focus {
+    background: #172554;
+    color: #E8EDF7 !important;
+    border: 1px solid #C5CEE0 !important;
 }
 
 .action-buttons .btn-edit:hover {
-    background: var(--purple);
-    color: white;
-    border-color: var(--purple);
-    box-shadow: 0 4px 10px rgba(98, 70, 234, 0.22);
+    background: #172554 !important;
+    color: #FFFFFF !important;
+    border-color: #172554 !important;
+    box-shadow: 0 4px 10px rgba(23, 37, 84, 0.18);
     transform: translateY(-2px);
 }
 
-/* DELETE */
+/* DELETE BUTTON */
 
 .action-buttons .btn-delete {
-    background: #FFF1F2;
-    color: #E11D48;
-    border-color: #FECDD3;
+    background: var(--white);
+    color: var(--navy);
+    border-color: var(--navy);
 }
 
 .action-buttons .btn-delete:hover {
-    background: #E11D48;
-    color: white;
-    border-color: #E11D48;
-    box-shadow: 0 4px 10px rgba(225, 29, 72, 0.20);
+    background: var(--navy-dark);
+    color: var(--white);
+    border-color: var(--navy-dark);
+    box-shadow: 0 4px 10px rgba(23, 37, 84, 0.20);
     transform: translateY(-2px);
 }
 
@@ -400,19 +434,19 @@ textarea.form-control {
 ===================================== */
 
 .modal-content {
-    border: none;
+    border: 1px solid var(--border);
     border-radius: 14px;
     box-shadow: 0 10px 35px rgba(23, 37, 84, 0.12);
 }
 
 .modal-header {
     padding: 20px 23px;
-    border-bottom: 1px solid #F0EFF5;
+    border-bottom: 1px solid var(--border);
 }
 
 .modal-title {
     color: var(--navy);
-    font-size: 17px;
+    font-size: 21px;
     font-weight: 750;
 }
 
@@ -424,24 +458,24 @@ textarea.form-control {
 
 .modal-footer {
     padding: 16px 23px;
-    border-top: 1px solid #F0EFF5;
+    border-top: 1px solid var(--border);
     gap: 9px;
 }
 
 .modal-footer .btn-delete {
-    background: #E11D48;
-    color: white;
-    border: none;
+    background: var(--navy);
+    color: var(--white);
+    border: 1px solid var(--navy);
     border-radius: 8px;
     min-height: 40px;
     padding: 9px 17px;
-    font-size: 13px;
+    font-size: 14px;
     font-weight: 700;
 }
 
 .modal-footer .btn-delete:hover {
-    background: #BE123C;
-    color: white;
+    background: var(--navy-dark);
+    color: var(--white);
 }
 
 /* =====================================
@@ -450,7 +484,7 @@ textarea.form-control {
 
 .empty-icon {
     font-size: 40px;
-    color: #A78BFA;
+    color: var(--navy);
     display: block;
     margin-bottom: 12px;
 }
@@ -458,10 +492,20 @@ textarea.form-control {
 .table tbody td h5 {
     color: var(--navy);
     font-weight: 700;
+    font-size: 18px;
 }
 
 /* =====================================
-   RESPONSIVE
+   HELPER TEXT
+===================================== */
+
+.form-text,
+.text-muted {
+    font-size: 14px;
+}
+
+/* =====================================
+   RESPONSIVE - TABLET
 ===================================== */
 
 @media (max-width: 992px) {
@@ -470,9 +514,20 @@ textarea.form-control {
         padding: 25px;
     }
 
+    .page-header h2 {
+        font-size: 28px;
+    }
+
+    .form-heading h4 {
+        font-size: 20px;
+    }
 }
 
-@media (max-width: 768px) {
+/* =====================================
+   RESPONSIVE - MOBILE
+===================================== */
+
+@media (max-width: 767px) {
 
     .main-content {
         margin-left: 0;
@@ -481,7 +536,13 @@ textarea.form-control {
     }
 
     .page-header h2 {
-        font-size: 24px;
+        font-size: 27px;
+    }
+
+    .page-header p {
+    color: var(--navy);
+    font-size: 14px;
+    margin-bottom: 0;
     }
 
     .event-form-card .card-body,
@@ -489,8 +550,38 @@ textarea.form-control {
         padding: 16px;
     }
 
+    .form-heading h4 {
+        font-size: 19px;
+    }
+
+    .form-heading p {
+        font-size: 13px;
+        color: var(--navy);
+    }
+
+    .form-update {
+        font-size: 13px;
+        color: var(--navy);
+        font-style: italic;
+    }
+
+    .form-label {
+        font-size: 14px;
+    }
+
+    .form-control,
+    .form-select {
+        font-size: 14px;
+    }
+
+    .event-form-card .medium-field,
+    .event-form-card .full-field {
+        width: 100%;
+    }
+
     .search-box {
         width: 100%;
+        font-size: 14px;
     }
 
     .form-actions {
@@ -500,6 +591,8 @@ textarea.form-control {
     .btn-update,
     .btn-cancel {
         width: 100%;
+        font-size: 14px;
+        color: var(--navy);
     }
 
     .action-buttons {
@@ -509,7 +602,37 @@ textarea.form-control {
     .action-buttons .btn {
         min-width: 75px;
         padding: 7px 9px;
-        font-size: 11px;
+        font-size: 13px;
     }
 
+    .event-table-card h4 {
+        font-size: 19px;
+    }
+
+    .table thead th,
+    .table tbody td {
+        font-size: 13px;
+    }
+
+    .capacity-badge,
+    .status-badge {
+        font-size: 12px;
+    }
+
+    .modal-title {
+        font-size: 19px;
+    }
+
+    .modal-body {
+        font-size: 14px;
+    }
+
+    .modal-footer .btn-delete {
+        font-size: 14px;
+    }
+
+    .form-text,
+    .text-muted {
+        font-size: 13px;
+    }
 }

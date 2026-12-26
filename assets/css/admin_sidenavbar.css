@@ -1,22 +1,45 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
 
+/* ==========================================
+   EVENTIQ ADMIN SIDEBAR
+   Navy Blue Background
+   Medium Purple Icons
+   White Text
+========================================== */
+
 :root {
+
+    /* NAVY BLUE */
     --navy: #172554;
-    --purple: #A855F7;
-    --light-lavender: #E9D5FF;
-    --pale-lavender: #F3E8FF;
+    --navy-dark: #101B40;
+    --navy-light: #26376B;
+
+    /* MEDIUM PURPLE */
+    --purple: #8B5CF6;
+    --purple-dark: #7C3AED;
+
+    /* WHITE */
     --white: #FFFFFF;
+
+    /* SUPPORTING COLOURS */
+    --muted: #CBD5E1;
+    --border: rgba(255, 255, 255, 0.12);
 }
 
 * {
     box-sizing: border-box;
 }
 
+/* ==========================================
+   SIDEBAR
+========================================== */
+
 .admin-sidebar {
     position: fixed;
     top: 0;
     left: 0;
+
     width: 270px;
     height: 100vh;
 
@@ -25,17 +48,19 @@
 
     font-family: 'Inter', sans-serif;
 
-    /* Main Navy Blue Background */
     background: var(--navy);
-
     color: var(--white);
 
-    box-shadow: 8px 0 35px rgba(23, 37, 84, 0.20);
+    border-right: 1px solid var(--border);
+
+    box-shadow: 8px 0 35px rgba(0, 0, 0, 0.20);
 
     z-index: 1000;
 }
 
-/* BRAND */
+/* ==========================================
+   BRAND
+========================================== */
 
 .sidebar-brand {
     height: 95px;
@@ -45,7 +70,7 @@
     align-items: center;
     gap: 13px;
 
-    border-bottom: 1px solid rgba(233, 213, 255, 0.2);
+    border-bottom: 1px solid var(--border);
 }
 
 .brand-logo {
@@ -61,42 +86,55 @@
     background: var(--purple);
 
     color: var(--white);
+
     font-size: 28px;
     font-weight: 800;
 
-    box-shadow: 0 0 22px rgba(168, 85, 247, 0.5);
+    box-shadow: 0 0 18px rgba(139, 92, 246, 0.25);
 }
 
 .brand-info h4 {
     font-size: 21px;
     font-weight: 800;
+
     margin: 0;
+
     color: var(--white);
+
     letter-spacing: 0.4px;
 }
 
 .brand-info span {
     display: block;
+
     margin-top: 4px;
 
-    color: var(--light-lavender);
+    color: var(--muted);
+
     font-size: 9px;
     font-weight: 700;
+
     letter-spacing: 1.8px;
 }
 
-/* MENU WRAPPER */
+/* ==========================================
+   MENU WRAPPER
+========================================== */
 
 .sidebar-menu-wrapper {
     flex: 1;
+
     padding: 27px 15px;
+
     overflow-y: auto;
 }
 
 .menu-label {
-    color: var(--light-lavender);
+    color: var(--muted);
+
     font-size: 10px;
     font-weight: 800;
+
     letter-spacing: 1.7px;
 
     margin: 0 0 15px 12px;
@@ -105,21 +143,26 @@
 .sidebar-navigation {
     display: flex;
     flex-direction: column;
+
     gap: 7px;
 }
 
-/* MENU LINKS */
+/* ==========================================
+   MENU LINKS
+========================================== */
 
 .sidebar-link {
     min-height: 48px;
 
     display: flex;
     align-items: center;
+
     gap: 14px;
 
     padding: 12px 15px;
 
     color: var(--white);
+
     text-decoration: none;
 
     border-radius: 10px;
@@ -130,46 +173,73 @@
     transition: all 0.3s ease;
 }
 
+/* PURPLE ICONS */
+
 .sidebar-link i {
     width: 22px;
+
     font-size: 18px;
+
     text-align: center;
-    color: var(--light-lavender);
+
+    color: var(--purple) !important;
 }
 
-/* HOVER */
+/* ==========================================
+   HOVER EFFECT
+========================================== */
 
 .sidebar-link:hover {
     color: var(--white);
-    background: rgba(168, 85, 247, 0.22);
+
+    background: var(--purple-dark);
+
     transform: translateX(4px);
 }
 
 .sidebar-link:hover i {
-    color: var(--white);
+    color: var(--white) !important;
 }
 
+/* ==========================================
+   ACTIVE LINK
+========================================== */
 
+.sidebar-link.active {
+    background: var(--purple);
+
+    color: var(--white);
+
+    font-weight: 700;
+}
 
 .sidebar-link.active i {
-    color: var(--white);
+    color: var(--white) !important;
 }
+
+/* ==========================================
+   PREFERENCES SECTION
+========================================== */
 
 .preferences-label {
     margin-top: 32px;
 }
 
-/* PROFILE */
+/* ==========================================
+   PROFILE SECTION
+========================================== */
 
 .sidebar-profile {
     min-height: 85px;
+
     padding: 16px;
 
     display: flex;
     align-items: center;
+
     gap: 11px;
 
-    border-top: 1px solid rgba(233, 213, 255, 0.2);
+    border-top: 1px solid var(--border);
 }
 
 .profile-avatar {
@@ -185,6 +255,7 @@
     background: var(--purple);
 
     color: var(--white);
+
     font-size: 20px;
 }
 
@@ -194,29 +265,55 @@
 
 .profile-details h6 {
     margin: 0 0 4px;
+
     color: var(--white);
+
     font-size: 12px;
     font-weight: 700;
 }
 
 .profile-details span {
-    color: var(--light-lavender);
+    color: var(--muted);
+
     font-size: 10px;
 }
 
+/* ==========================================
+   LOGOUT BUTTON
+========================================== */
+
 .logout-btn {
     border: none;
-    background: transparent;
-    color: var(--light-lavender);
-    font-size: 19px;
+
+    background: var(--white);
+
+    color: var(--navy);
+
+    font-size: 17px;
+
     cursor: pointer;
+
+    width: 36px;
+    height: 36px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 9px;
+
+    transition: 0.3s ease;
 }
 
 .logout-btn:hover {
-    color: var(--purple);
+    background: var(--purple);
+
+    color: var(--white);
 }
 
-/* MOBILE */
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
 
 .mobile-menu-btn,
 .close-sidebar,
@@ -228,7 +325,9 @@
 
     .admin-sidebar {
         width: 270px;
+
         transform: translateX(-100%);
+
         transition: transform 0.3s ease;
     }
 
@@ -236,11 +335,16 @@
         transform: translateX(0);
     }
 
+    /* MOBILE MENU BUTTON */
+
     .mobile-menu-btn {
         display: flex;
+
         position: fixed;
+
         top: 15px;
         left: 15px;
+
         z-index: 999;
 
         width: 43px;
@@ -250,29 +354,51 @@
         align-items: center;
 
         border: none;
+
         border-radius: 10px;
 
         background: var(--purple);
+
         color: var(--white);
+
         font-size: 23px;
+
         cursor: pointer;
     }
+
+    /* CLOSE BUTTON */
 
     .close-sidebar {
         display: block;
+
         margin-left: auto;
-        background: transparent;
+
+        background: var(--white);
+
         border: none;
-        color: var(--white);
+
+        color: var(--navy);
+
         font-size: 17px;
+
         cursor: pointer;
+
+        border-radius: 6px;
+
+        padding: 5px 9px;
     }
+
+    /* SIDEBAR OVERLAY */
 
     .sidebar-overlay.show {
         display: block;
+
         position: fixed;
+
         inset: 0;
+
         z-index: 999;
-        background: rgba(23, 37, 84, 0.65);
+
+        background: rgba(16, 27, 64, 0.65);
     }
 }

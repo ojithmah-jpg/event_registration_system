@@ -1,3 +1,18 @@
+/* =====================================
+   EVENTIQ REGISTRATION PAGE
+   Navy Blue | White
+===================================== */
+
+:root {
+    --navy: #172554;
+    --navy-dark: #101B40;
+    --navy-light: #263B70;
+    --white: #FFFFFF;
+    --background: #F4F6FB;
+    --border: #DCE2EE;
+    --text: #334155;
+    --muted: #64748B;
+}
 
 /* =====================================
    MAIN PAGE LAYOUT
@@ -5,7 +20,7 @@
 
 body {
     margin: 0;
-    background: #FAF9FF;
+    background: var(--background);
     font-family: 'Inter', sans-serif;
 }
 
@@ -36,20 +51,21 @@ body {
 }
 
 .registration-header h1 {
-    color: #172554;
-    font-size: 30px;
+    color: var(--navy);
+    font-size: 32px;
     font-weight: 800;
     margin: 8px 0;
 }
 
 .registration-header p {
-    color: #64748B;
+    color: var(--navy);
     margin: 0;
+    font-size: 14px;
 }
 
 .page-label {
-    color: #6246EA;
-    font-size: 12px;
+    color: var(--navy);
+    font-size: 13px;
     font-weight: 800;
     letter-spacing: 1.5px;
 }
@@ -63,18 +79,19 @@ body {
     align-items: center;
     gap: 8px;
     padding: 11px 20px;
-    background: white;
-    color: #6246EA;
-    border: 1px solid #6246EA;
+    background: var(--white);
+    color: var(--navy);
+    border: 1px solid var(--navy);
     border-radius: 9px;
     text-decoration: none;
+    font-size: 14px;
     font-weight: 600;
     transition: 0.3s;
 }
 
 .btn-back:hover {
-    background: #6246EA;
-    color: white;
+    background: var(--navy);
+    color: var(--white);
 }
 
 /* =====================================
@@ -85,18 +102,18 @@ body {
     display: flex;
     align-items: center;
     gap: 18px;
-    background: white;
+    background: var(--white);
     padding: 23px 28px;
     border-radius: 14px;
-    box-shadow: 0 5px 25px rgba(23, 37, 84, 0.05);
+    box-shadow: 0 5px 25px rgba(23, 37, 84, 0.06);
     margin-bottom: 25px;
 }
 
 .summary-icon {
     width: 55px;
     height: 55px;
-    background: #F3E8FF;
-    color: #6246EA;
+    background: var(--navy);
+    color: var(--white);
     border-radius: 12px;
     display: flex;
     align-items: center;
@@ -105,21 +122,22 @@ body {
 }
 
 .summary-card span {
-    color: #64748B;
-    font-size: 13px;
-    font-weight: 600;
+    color: var(--navy);
+    font-size: 14px;
+    font-weight: 700;
 }
 
 .summary-card h2 {
-    color: #172554;
-    font-size: 27px;
+    color: var(--navy);
+    font-size: 29px;
     font-weight: 800;
     margin: 3px 0;
 }
 
 .summary-card p {
-    color: #94A3B8;
-    font-size: 12px;
+    color: var(--navy);
+    opacity: 0.8;
+    font-size: 13px;
     margin: 0;
 }
 
@@ -128,7 +146,7 @@ body {
 ===================================== */
 
 .registration-card {
-    background: white;
+    background: var(--white);
     padding: 30px;
     border-radius: 16px;
     box-shadow: 0 5px 25px rgba(23, 37, 84, 0.06);
@@ -143,15 +161,15 @@ body {
     align-items: center;
     gap: 15px;
     padding-bottom: 23px;
-    border-bottom: 1px solid #EAEAF2;
+    border-bottom: 1px solid #EAEFF6;
     margin-bottom: 25px;
 }
 
 .heading-icon {
     width: 48px;
     height: 48px;
-    background: #F3E8FF;
-    color: #6246EA;
+    background: var(--navy);
+    color: var(--white);
     border-radius: 11px;
     display: flex;
     align-items: center;
@@ -160,15 +178,15 @@ body {
 }
 
 .card-heading h2 {
-    color: #172554;
-    font-size: 20px;
+    color: var(--navy);
+    font-size: 21px;
     font-weight: 750;
     margin-bottom: 5px;
 }
 
 .card-heading p {
-    color: #64748B;
-    font-size: 13px;
+    color: var(--navy);
+    font-size: 14px;
     margin: 0;
 }
 
@@ -177,15 +195,15 @@ body {
 ===================================== */
 
 .filter-form {
-    background: #FAF9FF;
+    background: var(--background);
     padding: 20px;
     border-radius: 12px;
     margin-bottom: 25px;
 }
 
 .form-label {
-    color: #172554;
-    font-size: 13px;
+    color: var(--navy);
+    font-size: 14px;
     font-weight: 650;
     margin-bottom: 8px;
 }
@@ -193,15 +211,17 @@ body {
 .form-control,
 .form-select {
     min-height: 44px;
-    border: 1px solid #DCDCE8;
+    border: 1px solid var(--border);
     border-radius: 8px;
-    font-size: 13px;
+    font-size: 14px;
+    color: var(--navy);
+    background-color: var(--white);
 }
 
 .form-control:focus,
 .form-select:focus {
-    border-color: #6246EA;
-    box-shadow: 0 0 0 3px rgba(98, 70, 234, 0.12);
+    border-color: var(--navy);
+    box-shadow: 0 0 0 3px rgba(23, 37, 84, 0.12);
 }
 
 .search-box {
@@ -213,12 +233,16 @@ body {
     left: 13px;
     top: 50%;
     transform: translateY(-50%);
-    color: #94A3B8;
+    color: var(--navy);
 }
 
 .search-box input {
     padding-left: 38px;
 }
+
+/* =====================================
+   FILTER BUTTONS
+===================================== */
 
 .filter-buttons {
     display: flex;
@@ -229,17 +253,19 @@ body {
 .btn-search {
     min-height: 44px;
     flex: 1;
-    background: linear-gradient(135deg, #6246EA, #8065F2);
-    color: white;
-    border: none;
+    background: var(--navy);
+    color: var(--white);
+    border: 1px solid var(--navy);
     border-radius: 8px;
-    font-size: 13px;
+    font-size: 14px;
     font-weight: 700;
     transition: 0.3s;
 }
 
 .btn-search:hover {
-    background: #5035D5;
+    background: var(--navy-dark);
+    border-color: var(--navy-dark);
+    color: var(--white);
 }
 
 .btn-reset {
@@ -248,16 +274,16 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    background: white;
-    border: 1px solid #DCDCE8;
+    background: var(--white);
+    border: 1px solid var(--navy);
     border-radius: 8px;
-    color: #64748B;
+    color: var(--navy);
     text-decoration: none;
 }
 
 .btn-reset:hover {
-    color: #6246EA;
-    border-color: #6246EA;
+    background: var(--navy);
+    color: var(--white);
 }
 
 /* =====================================
@@ -270,25 +296,26 @@ body {
 }
 
 .registration-table thead th {
-    background: #F8F7FC;
-    color: #64748B;
-    font-size: 11px;
+    background: var(--navy);
+    color: var(--white);
+    font-size: 12px;
     font-weight: 800;
     letter-spacing: 0.4px;
     padding: 17px 13px;
     white-space: nowrap;
-    border-bottom: 1px solid #EAEAF2;
+    border-bottom: 1px solid var(--navy-dark);
 }
 
 .registration-table tbody td {
-    color: #475569;
-    font-size: 12px;
+    color: var(--text);
+    font-size: 13px;
     padding: 16px 13px;
-    border-bottom: 1px solid #F1F0F7;
+    border-bottom: 1px solid #EAEFF6;
+    background: var(--white);
 }
 
-.registration-table tbody tr:hover {
-    background: #FCFBFF;
+.registration-table tbody tr:hover td {
+    background: #F1F4FA;
 }
 
 /* =====================================
@@ -296,7 +323,8 @@ body {
 ===================================== */
 
 .registration-id {
-    color: #6246EA;
+    color: var(--navy);
+    font-size: 14px;
     font-weight: 750;
 }
 
@@ -304,7 +332,8 @@ body {
     display: flex;
     align-items: center;
     gap: 10px;
-    color: #172554;
+    color: var(--navy);
+    font-size: 14px;
     font-weight: 700;
     white-space: nowrap;
 }
@@ -313,18 +342,19 @@ body {
     width: 34px;
     height: 34px;
     border-radius: 50%;
-    background: #F3E8FF;
-    color: #6246EA;
+    background: var(--navy);
+    color: var(--white);
     display: flex;
     justify-content: center;
     align-items: center;
     font-weight: 800;
-    font-size: 13px;
+    font-size: 14px;
     flex-shrink: 0;
 }
 
 .event-name {
-    color: #475569;
+    color: var(--text);
+    font-size: 14px;
     font-weight: 600;
 }
 
@@ -336,46 +366,64 @@ body {
     display: inline-block;
     padding: 6px 11px;
     border-radius: 20px;
-    font-size: 11px;
+    font-size: 12px;
     font-weight: 750;
     white-space: nowrap;
 }
 
 .status-registered {
-    background: #F3E8FF;
-    color: #6246EA;
+    background: var(--navy);
+    color: var(--white);
 }
 
 .status-confirmed {
-    background: #DCFCE7;
-    color: #15803D;
+    background: #6246EA;
+    color: var(--navy);
 }
 
 .status-cancelled {
-    background: #FEE2E2;
-    color: #DC2626;
+    background: #F1F2F5;
+    color: #475569;
+}
+
+.status-attended {
+    background: #6246EA;
+    color: var(--white);
 }
 
 /* =====================================
-   VIEW BUTTON
+   DELETE BUTTON
 ===================================== */
 
-.btn-view {
+.delete-registration-form {
+    display: inline-flex;
+    margin: 0;
+}
+
+.btn-delete {
     width: 34px;
     height: 34px;
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    background: #F3E8FF;
-    color: #6246EA;
+    background: var(--navy);
+    color: var(--white);
+    border: 1px solid var(--navy);
     border-radius: 8px;
-    text-decoration: none;
-    transition: 0.3s;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s ease;
 }
 
-.btn-view:hover {
-    background: #6246EA;
-    color: white;
+.btn-delete:hover {
+    background: var(--navy-dark);
+    border-color: var(--navy-dark);
+    color: var(--white);
+}
+
+.btn-delete:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(23, 37, 84, 0.15);
 }
 
 /* =====================================
@@ -388,19 +436,21 @@ body {
 }
 
 .empty-state i {
-    color: #B9A9F7;
+    color: var(--navy);
     font-size: 42px;
 }
 
 .empty-state h5 {
-    color: #172554;
+    color: var(--navy);
+    font-size: 18px;
     font-weight: 750;
     margin-top: 12px;
 }
 
 .empty-state p {
-    color: #94A3B8;
-    font-size: 13px;
+    color: var(--navy);
+    opacity: 0.8;
+    font-size: 14px;
     margin: 0;
 }
 
@@ -410,12 +460,22 @@ body {
 
 .table-footer {
     padding-top: 18px;
-    color: #64748B;
-    font-size: 13px;
+    color: var(--navy);
+    font-size: 14px;
 }
 
 .table-footer strong {
-    color: #6246EA;
+    color: var(--navy);
+    font-weight: 800;
+}
+
+/* =====================================
+   ICON COLORS
+===================================== */
+
+.registration-page i,
+.registration-page .bi {
+    transition: 0.3s ease;
 }
 
 /* =====================================
@@ -423,7 +483,6 @@ body {
 ===================================== */
 
 @media (max-width: 992px) {
-
     .main-content {
         padding: 25px;
     }
@@ -431,11 +490,9 @@ body {
     .registration-card {
         padding: 22px;
     }
-
 }
 
 @media (max-width: 768px) {
-
     .main-content {
         margin-left: 0;
         width: 100%;
@@ -448,7 +505,7 @@ body {
     }
 
     .registration-header h1 {
-        font-size: 25px;
+        font-size: 27px;
     }
 
     .registration-card {
@@ -458,5 +515,4 @@ body {
     .filter-buttons {
         margin-top: 5px;
     }
-
 }
