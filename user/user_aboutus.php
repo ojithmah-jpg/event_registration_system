@@ -14,7 +14,7 @@
         <div class="about-hero-content">
             <span class="about-badge">
                 <i class="bi bi-stars"></i>
-                GET TO KNOW EVENTIQ
+                GET TO VIEW
             </span>
 
             <h1>
